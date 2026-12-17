@@ -1,0 +1,5 @@
+# Netlify / Static Hosting Redirects
+/about-us        /about.html       301
+/products-all    /products.html    301
+/contact-us      /contact.html     301
+/*               /404.html         404

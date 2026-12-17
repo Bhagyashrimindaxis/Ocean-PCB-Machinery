@@ -1,0 +1,12 @@
+# Apache Configuration — OCEAN PCB MACHINERY
+RewriteEngine On
+ErrorDocument 404 /404.html
+
+# Enable Browser Caching for Assets
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+  ExpiresByType image/png "access plus 6 months"
+  ExpiresByType image/webp "access plus 6 months"
+</IfModule>
