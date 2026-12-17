@@ -299,7 +299,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!card.dataset.delay) card.dataset.delay = String((idx % 4) * 80);
   });
 
-  const revealEls = document.querySelectorAll('.reveal-fade-up, .reveal-fade-left, .reveal-fade-right, .reveal-zoom-in');
+  const revealEls = document.querySelectorAll('.reveal-fade-up, .reveal-fade-left, .reveal-fade-right, .reveal-zoom-in, .reveal-blur-zoom');
   const revealObserver = new IntersectionObserver((entries, obs) => {
     entries.forEach((entry) => {
       if (entry.isIntersecting) {
@@ -389,108 +389,148 @@ document.addEventListener('DOMContentLoaded', () => {
      11. Product Filtering & Product Details Modal
      ------------------------------------------------------------------------ */
   const productData = {
-    'cnc-drilling': {
+    '2-spindle-pcb-drilling-machine-2': {
+      title: '2-Spindle PCB Drilling Machine',
+      category: 'Drilling',
+      img: 'assets/img/2-spindle-pcb-drilling-machine-2.webp',
+      desc: 'Heavy-duty 2-spindle CNC PCB drilling machine built on a rigid steel cabinet with dual synchronized spindles for high-throughput PCB production.',
+      specs: [
+        ['Spindle Count', '2 Synchronized High-Speed Spindles'],
+        ['Positioning Accuracy', '±0.01 mm'],
+        ['Table Construction', 'Precision Stabilized Drilling Bed'],
+        ['Control Interface', 'Front Panel E-Stop & Start Interlock']
+      ]
+    },
+    'automatic-pcb-drilling-machine-2': {
+      title: 'Automatic PCB Drilling Machine',
+      category: 'Drilling',
+      img: 'assets/img/automatic-pcb-drilling-machine-2.webp',
+      desc: 'Enclosed automatic multi-head PCB drilling center with pneumatic lift-up hood, industrial PC workstation, and high-speed spindle assembly.',
+      specs: [
+        ['Spindle Configuration', '3-Head Automatic CNC Assembly'],
+        ['Positioning Accuracy', '±0.005 mm'],
+        ['Safety Shield', 'Full Pneumatic Lift-Up Enclosure'],
+        ['Controller', 'Side-Arm Industrial PC Workstation']
+      ]
+    },
+    'automatic-tool-change-pcb-drilling-and-routing-machine-1': {
+      title: 'Automatic Tool Change PCB Drilling and Routing Machine',
+      category: 'Drilling / ATC',
+      img: 'assets/img/automatic-tool-change-pcb-drilling-and-routing-machine-1.webp',
+      desc: 'Automatic Tool Change (ATC) PCB drilling and routing head with a multi-station linear tool rack for automated multi-diameter hole and contour processing.',
+      specs: [
+        ['Tool Magazine', 'Linear Auto Tool Rack (T1–T18)'],
+        ['Positioning Accuracy', '±0.005 mm'],
+        ['Drive System', 'Precision Ballscrew & Linear Guide'],
+        ['Application', 'Drilling & Routing Multi-Up FR4 Panels']
+      ]
+    },
+    'automatic-tool-change-pcb-drilling-machine-1': {
+      title: 'Automatic Tool Change PCB Drilling Machine',
+      category: 'Drilling / ATC',
+      img: 'assets/img/automatic-tool-change-pcb-drilling-machine-1.webp',
+      desc: 'Enclosed DrillMaster Automatic Tool Change CNC PCB drilling machine featuring a lift-up protective hood and integrated PC CNC controller.',
+      specs: [
+        ['Spindle Speed', 'Up to 60,000 RPM'],
+        ['Repeatability', '±0.01 mm'],
+        ['Enclosure', 'Pneumatic Lift-Up Safety Hood'],
+        ['Controller', 'Dedicated PC CNC Motion System']
+      ]
+    },
+    'cnc-pcb-drilling-machine-1': {
       title: 'CNC PCB Drilling Machine',
       category: 'Drilling',
-      img: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80',
-      desc: 'High-speed 6-spindle air-bearing CNC drilling center built on a thermally stabilized granite base for HDI micro-vias and multilayer through-hole production.',
+      img: 'assets/img/cnc-pcb-drilling-machine-1.webp',
+      desc: 'Open-gantry CNC PCB drilling machine with precision ground aluminum bed, water-cooled spindle, and continuous drag-chain cabling.',
       specs: [
-        ['Spindle Speed', '20,000 – 200,000 RPM (Air Bearing)'],
-        ['Positioning Accuracy', '±0.005 mm'],
-        ['Max Panel Size', '650 × 650 mm (per spindle)'],
-        ['Drill Diameter Range', '0.075 – 6.5 mm'],
-        ['Tool Magazine', '240 Stations / Spindle with Broken-Bit Laser Check']
+        ['Repeatability', '±0.015 mm'],
+        ['Worktable', 'Precision Ground Aluminum Bed'],
+        ['Spindle Cooling', 'Water-Cooled High-Frequency Spindle'],
+        ['Axis Drive', 'High-Precision Ballscrew X/Y/Z']
       ]
     },
-    'pcb-router': {
-      title: 'PCB Router / Depaneling Machine',
-      category: 'Routing',
-      img: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80',
-      desc: 'Dual-table high-speed milling depaneling router with CCD vision fiducial alignment and bottom-vacuum dust extraction for stress-free PCB singulation.',
+    'double-spindle-pcb-drilling-machine-2': {
+      title: 'Double Spindle PCB Drilling Machine',
+      category: 'Drilling',
+      img: 'assets/img/double-spindle-pcb-drilling-machine-2.webp',
+      desc: 'Twin synchronized open-gantry PCB drilling stations paired with independent control cabinets for parallel batch manufacturing.',
       specs: [
-        ['Routing Speed', 'Up to 100 mm/s'],
-        ['Spindle Power', '60,000 RPM ESD-Safe'],
+        ['Configuration', 'Dual Independent Gantry Workstations'],
         ['Repeatability', '±0.02 mm'],
-        ['Vision System', 'High-Resolution CCD Auto-Fiducial'],
-        ['Dust Collection', 'Integrated HEPA Vacuum System']
+        ['Workflow Mode', 'Parallel Loading & Continuous Operation'],
+        ['Control Units', 'Side-Mounted CNC Power & E-Stop Boxes']
       ]
     },
-    'etching-line': {
-      title: 'Automatic Etching Line',
-      category: 'Etching',
-      img: 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80',
-      desc: 'Modular horizontal vacuum-spray etching line engineered for ultra-fine inner and outer layer trace definition with automated ORP and specific gravity dosing.',
+    'multi-spindle-pcb-drilling-machine-2': {
+      title: 'Multi Spindle PCB Drilling Machine',
+      category: 'Drilling',
+      img: 'assets/img/multi-spindle-pcb-drilling-machine-2.webp',
+      desc: 'Enclosed multi-spindle CNC PCB drilling center engineered for nonstop industrial operation with integrated PC workstation.',
       specs: [
-        ['Min Line / Space', '25 / 25 μm (1 mil)'],
-        ['Conveyor Width', '650 mm (Adjustable Roller)'],
-        ['Line Speed', '0.5 – 6.0 m/min'],
-        ['Chemical Control', 'Closed-Loop ORP, Temp & Cu Monitor'],
-        ['Chassis Material', 'Welded Corrosion-Proof PP / Titanium']
+        ['Spindle Count', '3 Independent High-Speed Spindles'],
+        ['Spindle Speed', '20,000 – 120,000 RPM'],
+        ['Positioning Accuracy', '±0.005 mm'],
+        ['Control Interface', 'Industrial PC Console + Safety Enclosure']
       ]
     },
-    'vacuum-lamination': {
-      title: 'Vacuum Lamination Press',
-      category: 'Lamination',
-      img: 'https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=800&q=80',
-      desc: 'Multi-daylight hot and cold vacuum lamination press delivering uniform hydraulic pressure and thermal profiles for void-free multilayer and rigid-flex bonding.',
+    'pcb-drilling-machine-2': {
+      title: 'PCB Drilling Machine',
+      category: 'Drilling',
+      img: 'assets/img/pcb-drilling-machine-2.webp',
+      desc: 'Heavy-duty open-frame PCB drilling table built for quick panel fixture access, rigid X/Y ballscrew travel, and reliable batch production.',
       specs: [
-        ['Max Platen Temp', '400 °C (Oil / Electric Heating)'],
-        ['Temp Uniformity', '±1.5 °C across platen'],
-        ['Vacuum Level', '≤ 1 mbar'],
-        ['Daylight Openings', '4 to 12 Openings'],
-        ['Max Pressure', '450 Tons Proportional Hydraulic']
+        ['Positioning Accuracy', '±0.015 mm'],
+        ['Axis Drive', 'Ballscrew X/Y/Z'],
+        ['Frame Design', 'Heavy-Gauge Steel Gantry'],
+        ['Fixture Bed', 'Modular Multi-Panel Clamping Plate']
       ]
     },
-    'aoi-machine': {
-      title: 'AOI (Automated Optical Inspection)',
-      category: 'Inspection',
-      img: 'https://images.unsplash.com/photo-1555664424-778a1e5e1b48?auto=format&fit=crop&w=800&q=80',
-      desc: 'Dual-sided 25MP telecentric optical inspection platform powered by deep-learning defect classification to eliminate false calls and catch sub-10μm anomalies.',
+    'pcb-routing-machine-1': {
+      title: 'PCB Routing Machine',
+      category: 'Routing',
+      img: 'assets/img/pcb-routing-machine-1.webp',
+      desc: 'High-precision CNC PCB routing and depaneling machine mounted on a rigid cabinet with integrated monitor arm and E-stop controls.',
       specs: [
-        ['Optical Resolution', '3.5 μm / 5 μm / 10 μm Switchable'],
-        ['Min Defect Detection', '10 μm Open / Short / Nick'],
-        ['Scan Speed', 'Up to 180 Panels/Hour'],
-        ['Lighting', 'Multi-Angle RGB + Coaxial LED'],
-        ['MES Connectivity', 'SECS/GEM & Gerber CAM Auto-Compare']
+        ['Routing Feed Speed', 'Up to 80 mm/s'],
+        ['Repeatability', '±0.02 mm'],
+        ['Worktable', 'Precision Flat Routing Bed'],
+        ['Controller', 'Side-Arm PC CNC System']
       ]
     },
-    'reflow-oven': {
-      title: 'Reflow Soldering Oven',
-      category: 'Soldering',
-      img: 'https://images.unsplash.com/photo-1555664424-778a1e5e1b48?auto=format&fit=crop&w=800&q=80',
-      desc: '10-zone lead-free nitrogen-capable convection reflow oven with dual-rail conveyor, flux management system, and ultra-low thermal delta across dense PCBs.',
+    'single-spindle-pcb-drilling-machine-1': {
+      title: 'Single Spindle PCB Drilling Machine',
+      category: 'Drilling',
+      img: 'assets/img/single-spindle-pcb-drilling-machine-1.webp',
+      desc: 'Compact single-spindle CNC PCB drilling machine with dedicated cabinet, illuminated status controls, and PC motion workstation.',
       specs: [
-        ['Heating Zones', '10 Top / 10 Bottom + 3 Cooling'],
-        ['Temp Stability', '±1.0 °C'],
-        ['Nitrogen Purity', 'O2 < 50 ppm (Optional Closed-Loop)'],
-        ['Max PCB Width', '50 – 500 mm (Dual-Lane Ready)'],
-        ['Power Savings', 'Insulated Chamber (-30% kWh)']
+        ['Spindle Count', '1 High-Speed Spindle'],
+        ['Repeatability', '±0.015 mm'],
+        ['Cabinet Design', 'Enclosed Base with Side PC Arm'],
+        ['Safety Controls', 'Rotary Isolator & E-Stop Button']
       ]
     },
-    'solder-printer': {
-      title: 'Solder Paste Printer',
-      category: 'Soldering',
-      img: 'https://images.unsplash.com/photo-1597852074816-d933c7d2b988?auto=format&fit=crop&w=800&q=80',
-      desc: 'Fully automatic SMT stencil printer with closed-loop servo squeegee control, 2D solder paste inspection (SPI), and programmable wet/dry/vacuum stencil cleaning.',
+    'table-top-pcb-drilling-machine-4': {
+      title: 'Table Top PCB Drilling Machine',
+      category: 'Drilling',
+      img: 'assets/img/table-top-pcb-drilling-machine-4.webp',
+      desc: 'Benchtop CNC PCB drilling machine with T-slot aluminum bed, linear tool holder rack, and precision Z-axis gantry for prototyping and small batches.',
       specs: [
-        ['Alignment Repeatability', '±12.5 μm @ 6σ'],
-        ['Cycle Time', '< 8 seconds per board'],
-        ['Stencil Frame Size', 'Up to 737 × 737 mm'],
-        ['Squeegee Pressure', '0.5 – 15 kg Closed-Loop Servo'],
-        ['Inspection', 'Integrated 2D Bridge & Volume Check']
+        ['Form Factor', 'Compact Table-Top CNC Frame'],
+        ['Worktable', 'Precision T-Slot Aluminum Bed'],
+        ['Tool Holder', 'Integrated Side Tool Rack'],
+        ['Application', 'Prototyping & Fine-Pitch PCB Drilling']
       ]
     },
-    'screen-printer': {
-      title: 'Screen Printing Machine',
-      category: 'Etching',
-      img: 'https://images.unsplash.com/photo-1537462715879-360eeb61a0ad?auto=format&fit=crop&w=800&q=80',
-      desc: 'High-precision solder mask and legend screen printing machine featuring vacuum pin-registration table and uniform servo squeegee stroke.',
+    'three-spindle-cnc-pcb-drilling-machine-3': {
+      title: 'Three Spindle CNC PCB Drilling Machine',
+      category: 'Drilling',
+      img: 'assets/img/three-spindle-cnc-pcb-drilling-machine-3.webp',
+      desc: 'Full-cabinet three-spindle CNC PCB drilling machine with gas-strut lift hood, industrial PC workstation, and 650 × 650 mm panel capacity.',
       specs: [
-        ['Max Print Area', '600 × 700 mm'],
-        ['Registration Accuracy', '±0.02 mm'],
-        ['Substrate Thickness', '0.1 – 4.5 mm'],
-        ['Table System', 'Hard-Anodized Vacuum + Pin Lock'],
-        ['Control Interface', '10" Industrial Color Touchscreen PLC']
+        ['Spindle Configuration', '3-Head Simultaneous Air-Bearing'],
+        ['Max Panel Size', '650 × 650 mm'],
+        ['Safety Shield', 'Full Pneumatic Lift-Up Enclosure'],
+        ['Controls', 'Side-Arm Monitor + Industrial E-Stop Panel']
       ]
     }
   };
@@ -558,6 +598,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
   document.querySelectorAll('.view-details-btn').forEach((btn) => {
     btn.addEventListener('click', () => openModal(btn.dataset.productId));
+  });
+
+  document.querySelectorAll('.product-card[data-product-id]').forEach((card) => {
+    card.addEventListener('click', (e) => {
+      if (e.target.closest('.view-details-btn')) return;
+      openModal(card.dataset.productId);
+    });
   });
 
   if (modalClose) modalClose.addEventListener('click', closeModal);
@@ -817,5 +864,159 @@ document.addEventListener('DOMContentLoaded', () => {
       if (e.key === 'ArrowLeft') openLightbox(activeGalleryIndex - 1);
       if (e.key === 'ArrowRight') openLightbox(activeGalleryIndex + 1);
     });
+  }
+
+  /* ------------------------------------------------------------------------
+     14. Video-Inspired Motion Showcase: Interactive "How Does It Work?" & Echo
+     ------------------------------------------------------------------------ */
+  const hwConsoleCard = document.getElementById('hw-console-card');
+  if (hwConsoleCard) {
+    applyTilt(hwConsoleCard, 6);
+  }
+
+  const hwTabs = document.querySelectorAll('.hw-tab');
+  const hwPanels = document.querySelectorAll('.hw-panel');
+  const hwProgressFill = document.getElementById('hw-progress-fill');
+  const hwShowcase = document.getElementById('how-works-showcase');
+
+  if (hwTabs.length && hwPanels.length) {
+    let activeHw = 0;
+    let hwTimer;
+
+    const setHwStep = (index) => {
+      activeHw = (index + hwTabs.length) % hwTabs.length;
+      hwTabs.forEach((tab, idx) => {
+        const isCurrent = idx === activeHw;
+        tab.classList.toggle('active', isCurrent);
+        tab.setAttribute('aria-selected', String(isCurrent));
+      });
+      hwPanels.forEach((panel, idx) => {
+        panel.classList.toggle('active', idx === activeHw);
+      });
+      if (hwProgressFill) {
+        hwProgressFill.style.width = `${((activeHw + 1) / hwTabs.length) * 100}%`;
+      }
+    };
+
+    const startHwAuto = () => {
+      if (prefersReducedMotion) return;
+      clearInterval(hwTimer);
+      hwTimer = setInterval(() => setHwStep(activeHw + 1), 4200);
+    };
+
+    hwTabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        setHwStep(Number(tab.dataset.hw));
+        startHwAuto();
+      });
+    });
+
+    if (hwShowcase) {
+      hwShowcase.addEventListener('mouseenter', () => clearInterval(hwTimer));
+      hwShowcase.addEventListener('mouseleave', startHwAuto);
+    }
+
+    setHwStep(0);
+    startHwAuto();
+  }
+
+  // Cascading Echo Typography Highlight Sweep
+  const echoStack = document.getElementById('echo-stack');
+  if (echoStack && !prefersReducedMotion) {
+    const echoLines = echoStack.querySelectorAll('.echo-line');
+    if (echoLines.length) {
+      let echoIdx = 2;
+      setInterval(() => {
+        echoLines.forEach((line, i) => {
+          line.classList.remove('echo-active', 'echo-fade-1', 'echo-fade-2', 'echo-fade-3', 'echo-fade-4');
+          const dist = Math.abs(i - echoIdx);
+          if (dist === 0) line.classList.add('echo-active');
+          else if (dist === 1) line.classList.add('echo-fade-2');
+          else line.classList.add('echo-fade-1');
+        });
+        echoIdx = (echoIdx + 1) % echoLines.length;
+      }, 1600);
+    }
+  }
+
+  // Why Choose Us: Word-by-Word Blur & Shimmer Title Animation
+  const whyTitle = document.getElementById('why-animated-title');
+  if (whyTitle) {
+    const words = whyTitle.textContent.trim().split(/\s+/);
+    whyTitle.innerHTML = words
+      .map((word, idx) => {
+        const isAccent = idx >= words.length - 2 ? ' accent-word' : '';
+        const delay = prefersReducedMotion ? 0 : idx * 75;
+        return `<span class="why-word${isAccent}" style="transition-delay: ${delay}ms">${word}</span>`;
+      })
+      .join('');
+
+    if (prefersReducedMotion) {
+      whyTitle.classList.add('in-view');
+    } else {
+      const whyTitleObserver = new IntersectionObserver((entries, obs) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            whyTitle.classList.add('in-view');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.25 });
+      whyTitleObserver.observe(whyTitle);
+    }
+  }
+
+  /* ------------------------------------------------------------------------
+     15. Homepage Infinite Loop Product Carousel
+     ------------------------------------------------------------------------ */
+  const prodCarousel = document.getElementById('products-carousel');
+  const prodTrack = prodCarousel ? prodCarousel.querySelector('.products-carousel-track') : null;
+  if (prodCarousel && prodTrack) {
+    const originals = Array.from(prodTrack.children);
+    originals.forEach((card) => {
+      const clone = card.cloneNode(true);
+      clone.setAttribute('aria-hidden', 'true');
+      clone.classList.add('revealed');
+      clone.addEventListener('click', () => openModal(clone.dataset.productId));
+      prodTrack.appendChild(clone);
+    });
+
+    let offset = 0;
+    let isPaused = false;
+    let stepBoost = 0;
+    const baseSpeed = prefersReducedMotion ? 0 : 0.75;
+
+    const getLoopWidth = () => prodTrack.scrollWidth / 2;
+
+    const tickCarousel = () => {
+      const loopW = getLoopWidth();
+      if (loopW > 0) {
+        if (!isPaused) {
+          offset += baseSpeed;
+        }
+        if (Math.abs(stepBoost) > 0.2) {
+          const delta = stepBoost * 0.14;
+          offset += delta;
+          stepBoost -= delta;
+        } else {
+          stepBoost = 0;
+        }
+        offset = ((offset % loopW) + loopW) % loopW;
+        prodTrack.style.transform = `translate3d(${-offset.toFixed(2)}px, 0, 0)`;
+      }
+      requestAnimationFrame(tickCarousel);
+    };
+
+    prodCarousel.addEventListener('mouseenter', () => { isPaused = true; });
+    prodCarousel.addEventListener('mouseleave', () => { isPaused = false; });
+    prodCarousel.addEventListener('touchstart', () => { isPaused = true; }, { passive: true });
+    prodCarousel.addEventListener('touchend', () => { isPaused = false; }, { passive: true });
+
+    const prevBtn = document.getElementById('prod-prev');
+    const nextBtn = document.getElementById('prod-next');
+    if (prevBtn) prevBtn.addEventListener('click', () => { stepBoost -= 302; });
+    if (nextBtn) nextBtn.addEventListener('click', () => { stepBoost += 302; });
+
+    requestAnimationFrame(tickCarousel);
   }
 });

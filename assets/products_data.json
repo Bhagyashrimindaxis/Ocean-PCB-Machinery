@@ -1,82 +1,74 @@
 [
   {
-    "id": "cnc-drilling",
-    "model": "OP-DR600",
+    "id": "2-spindle-pcb-drilling-machine-2",
+    "name": "2-Spindle PCB Drilling Machine",
+    "category": "Drilling",
+    "image": "assets/img/2-spindle-pcb-drilling-machine-2.webp"
+  },
+  {
+    "id": "automatic-pcb-drilling-machine-2",
+    "name": "Automatic PCB Drilling Machine",
+    "category": "Drilling",
+    "image": "assets/img/automatic-pcb-drilling-machine-2.webp"
+  },
+  {
+    "id": "automatic-tool-change-pcb-drilling-and-routing-machine-1",
+    "name": "Automatic Tool Change PCB Drilling and Routing Machine",
+    "category": "Drilling / ATC",
+    "image": "assets/img/automatic-tool-change-pcb-drilling-and-routing-machine-1.webp"
+  },
+  {
+    "id": "automatic-tool-change-pcb-drilling-machine-1",
+    "name": "Automatic Tool Change PCB Drilling Machine",
+    "category": "Drilling / ATC",
+    "image": "assets/img/automatic-tool-change-pcb-drilling-machine-1.webp"
+  },
+  {
+    "id": "cnc-pcb-drilling-machine-1",
     "name": "CNC PCB Drilling Machine",
     "category": "Drilling",
-    "accuracy": "±0.005 mm",
-    "spindleSpeed": "200,000 RPM",
-    "maxPanelSize": "650 × 650 mm",
-    "description": "High-speed 6-spindle air-bearing CNC drilling center built on a thermally stabilized granite base for HDI micro-vias and multilayer through-hole production."
+    "image": "assets/img/cnc-pcb-drilling-machine-1.webp"
   },
   {
-    "id": "pcb-router",
-    "model": "OP-RT200",
-    "name": "PCB Router / Depaneling Machine",
+    "id": "double-spindle-pcb-drilling-machine-2",
+    "name": "Double Spindle PCB Drilling Machine",
+    "category": "Drilling",
+    "image": "assets/img/double-spindle-pcb-drilling-machine-2.webp"
+  },
+  {
+    "id": "multi-spindle-pcb-drilling-machine-2",
+    "name": "Multi Spindle PCB Drilling Machine",
+    "category": "Drilling",
+    "image": "assets/img/multi-spindle-pcb-drilling-machine-2.webp"
+  },
+  {
+    "id": "pcb-drilling-machine-2",
+    "name": "PCB Drilling Machine",
+    "category": "Drilling",
+    "image": "assets/img/pcb-drilling-machine-2.webp"
+  },
+  {
+    "id": "pcb-routing-machine-1",
+    "name": "PCB Routing Machine",
     "category": "Routing",
-    "accuracy": "±0.02 mm",
-    "feedSpeed": "100 mm/s",
-    "vision": "CCD Auto-Fiducial",
-    "description": "Dual-table high-speed milling depaneling router with CCD vision fiducial alignment and bottom-vacuum dust extraction for stress-free PCB singulation."
+    "image": "assets/img/pcb-routing-machine-1.webp"
   },
   {
-    "id": "etching-line",
-    "model": "OP-ET450",
-    "name": "Automatic Etching Line",
-    "category": "Etching",
-    "lineSpace": "25 / 25 μm",
-    "lineSpeed": "0.5 – 6.0 m/min",
-    "control": "Closed-Loop ORP & Cu",
-    "description": "Modular horizontal vacuum-spray etching line engineered for ultra-fine inner and outer layer trace definition with automated ORP and specific gravity dosing."
+    "id": "single-spindle-pcb-drilling-machine-1",
+    "name": "Single Spindle PCB Drilling Machine",
+    "category": "Drilling",
+    "image": "assets/img/single-spindle-pcb-drilling-machine-1.webp"
   },
   {
-    "id": "vacuum-lamination",
-    "model": "OP-VL12",
-    "name": "Vacuum Lamination Press",
-    "category": "Lamination",
-    "vacuumLevel": "≤ 1 mbar",
-    "tempUniformity": "±1.5 °C",
-    "daylights": "4 – 12 Openings",
-    "description": "Multi-daylight hot and cold vacuum lamination press delivering uniform hydraulic pressure and thermal profiles for void-free multilayer and rigid-flex bonding."
+    "id": "table-top-pcb-drilling-machine-4",
+    "name": "Table Top PCB Drilling Machine",
+    "category": "Drilling",
+    "image": "assets/img/table-top-pcb-drilling-machine-4.webp"
   },
   {
-    "id": "aoi-machine",
-    "model": "OP-AOI25",
-    "name": "AOI (Automated Optical Inspection)",
-    "category": "Inspection",
-    "minDefect": "10 μm",
-    "optics": "25MP Telecentric",
-    "scanSpeed": "180 Panels/Hour",
-    "description": "Dual-sided 25MP telecentric optical inspection platform powered by deep-learning defect classification to eliminate false calls and catch sub-10μm anomalies."
-  },
-  {
-    "id": "reflow-oven",
-    "model": "OP-RF10N",
-    "name": "Reflow Soldering Oven",
-    "category": "Soldering",
-    "zones": "10 Top / 10 Bottom + 3 Cooling",
-    "tempStability": "±1.0 °C",
-    "nitrogen": "O2 < 50 ppm Ready",
-    "description": "10-zone lead-free nitrogen-capable convection reflow oven with dual-rail conveyor, flux management system, and ultra-low thermal delta across dense PCBs."
-  },
-  {
-    "id": "solder-printer",
-    "model": "OP-SP08",
-    "name": "Solder Paste Printer",
-    "category": "Soldering",
-    "repeatability": "±12.5 μm @ 6σ",
-    "cycleTime": "< 8 sec/board",
-    "inspection": "2D SPI Integrated",
-    "description": "Fully automatic SMT stencil printer with closed-loop servo squeegee control, 2D solder paste inspection (SPI), and programmable wet/dry/vacuum stencil cleaning."
-  },
-  {
-    "id": "screen-printer",
-    "model": "OP-SC70",
-    "name": "Screen Printing Machine",
-    "category": "Etching",
-    "registration": "±0.02 mm",
-    "maxPrintArea": "600 × 700 mm",
-    "control": "10\" Industrial Touchscreen PLC",
-    "description": "High-precision solder mask and legend screen printing machine featuring vacuum pin-registration table and uniform servo squeegee stroke."
+    "id": "three-spindle-cnc-pcb-drilling-machine-3",
+    "name": "Three Spindle CNC PCB Drilling Machine",
+    "category": "Drilling",
+    "image": "assets/img/three-spindle-cnc-pcb-drilling-machine-3.webp"
   }
 ]
