@@ -21,12 +21,12 @@
     content="OCEAN PCB MACHINERY | Precision PCB Machinery. Powering the Future of Electronics." />
   <meta property="og:description"
     content="Industrial-grade PCB drilling, routing, etching, lamination, AOI inspection, and soldering machinery trusted across 30+ countries." />
-  <meta property="og:image" content="assets/img/logo.png" />
+  <meta property="og:image" content="assets/img/logo.png?v=2" />
   <meta property="og:url" content="https://www.oceanpcbmachinery.com" />
   <meta name="twitter:card" content="summary_large_image" />
 
   <!-- Favicon -->
-  <link rel="icon" type="image/png" href="assets/img/logo.png" />
+  <link rel="icon" type="image/png" href="assets/img/logo.png?v=2" />
 
   <!-- Google Fonts: Montserrat (headings/wordmark) & Inter (body) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -40,8 +40,9 @@
     crossorigin="anonymous" referrerpolicy="no-referrer" />
 
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="assets/css/style.css?v=2" />
+  <link rel="stylesheet" href="assets/css/style.css?v=4" />
   <link rel="stylesheet" href="assets/css/motion.css?v=8" />
+  <link rel="stylesheet" href="assets/css/chikincnc-home.css?v=5" />
 
   <!-- Schema.org Structured Data -->
   <script type="application/ld+json">
@@ -105,7 +106,7 @@
         <a href="#home" class="nav-logo" aria-label="OCEAN PCB MACHINERY Home">
           <span class="logo-badge">
             <!-- Replace logo.png with your high-res company logo -->
-            <img src="assets/img/logo.png" alt="OCEAN PCB MACHINERY Logo" width="160" height="44" />
+            <img src="assets/img/logo.png?v=2" alt="OCEAN PCB MACHINERY Logo" width="160" height="44" />
           </span>
         </a>
 
@@ -156,110 +157,77 @@
 
   <main>
     <!-- =========================================================
-         C. HERO SECTION (CLEAN PRODUCT SHOWCASE)
+         1. HERO: MASTER PRECISION (CHIKINCNC-INSPIRED)
          ========================================================= -->
-    <section id="home" class="hero hero-clean">
-      <!-- Subtle PCB Circuit Canvas -->
-      <canvas id="pcb-canvas" class="hero-canvas" aria-hidden="true"></canvas>
-
-      <div class="container hero-clean-container">
-        <!-- Left: Clear, Simple Messaging -->
-        <div class="hero-content">
-          <div class="hero-pill">
-            <span class="pulse-dot" aria-hidden="true"></span>
-            <span class="small-caps">INDUSTRIAL PCB AUTOMATION</span>
+    <section id="home" class="ck-hero">
+      <div class="container ck-hero-grid">
+        <div class="ck-hero-copy is-entering" id="ck-hero-copy">
+          <div class="ck-hero-badge">
+            <i class="fa-solid fa-microchip" aria-hidden="true"></i>
+            <span id="ck-hero-badge-text">2-SPINDLE CNC SERIES &bull; OCEAN PCB MACHINERY</span>
           </div>
-
-          <h1 class="hero-title" id="hero-headline">
-            Precision PCB Machinery for Modern Production
+          <h1 class="ck-hero-h1" id="ck-hero-title">
+            2-SPINDLE PCB
+            <span>DRILLING MACHINE</span>
           </h1>
-
-          <p class="hero-subtitle">
-            High-accuracy CNC drilling, routing, and automated PCB equipment engineered for micron-level precision and
-            nonstop factory reliability.
+          <p class="ck-hero-desc" id="ck-hero-desc">
+            Dual 60,000 RPM spindle CNC drilling system engineered for high-speed parallel PCB drilling, precision dowel-pin fixturing, and 400,000+ drills per day.
           </p>
-
-          <div class="hero-actions">
-            <a href="#products" class="btn btn-primary ripple-btn">
-              <span>Explore Products</span>
+          <div class="ck-hero-actions">
+            <a href="products.html" class="ck-btn-primary">
+              <span>Explore All 32 Machines</span>
               <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
             </a>
-            <a href="contact.html" class="btn btn-hero-outline ripple-btn">
+            <a href="contact.html" class="ck-btn-outline">
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
               <span>Get a Quote</span>
             </a>
           </div>
-
-          <div class="hero-inline-stats">
-            <div class="inline-stat">
-              <strong><span class="counter" data-target="15">0</span>+</strong>
-              <span>Years Experience</span>
+          <div class="ck-hero-kpis">
+            <div class="ck-kpi-box">
+              <strong>60,000 RPM</strong>
+              <span>High-Speed Spindles</span>
             </div>
-            <div class="inline-stat">
-              <strong><span class="counter" data-target="500">0</span>+</strong>
-              <span>Machines Delivered</span>
+            <div class="ck-kpi-box">
+              <strong>&plusmn;15 &micro;m</strong>
+              <span>Positioning Precision</span>
             </div>
-            <div class="inline-stat">
-              <strong><span class="counter" data-target="30">0</span>+</strong>
-              <span>Countries Served</span>
-            </div>
-            <div class="inline-stat">
-              <strong><span class="counter" data-target="24">0</span>/7</strong>
-              <span>Support</span>
+            <div class="ck-kpi-box">
+              <strong>400k+ / Day</strong>
+              <span>Drill Throughput</span>
             </div>
           </div>
         </div>
 
-        <!-- Right: Clean Product Images Showcase (No Card Box) -->
-        <div class="hero-product-stage" aria-roledescription="carousel" aria-label="Featured PCB Machines">
-          <div class="hero-slides" id="hero-slides">
-            <div class="hero-slide active" data-slide="0">
-              <img src="assets/img/hero/2-spindle-pcb-drilling.webp?v=3" alt="2-Spindle PCB Drilling Machine" />
-              <span class="hero-product-caption">2-Spindle PCB Drilling Machine</span>
+        <div class="ck-hero-stage">
+          <div class="ck-hero-frame" id="ck-hero-frame">
+            <div class="ck-hero-slide active">
+              <img src="assets/img/hero/2-spindle-pcb-drilling.webp" alt="2-Spindle PCB Drilling Machine" />
             </div>
-            <div class="hero-slide" data-slide="1">
-              <img src="assets/img/hero/3-spindle-cnc-pcb-drilling.webp?v=3" alt="3-Spindle CNC PCB Drilling Machine" />
-              <span class="hero-product-caption">3-Spindle CNC PCB Drilling Machine</span>
+            <div class="ck-hero-slide">
+              <img src="assets/img/hero/3-spindle-cnc-pcb-drilling.webp?v=3" alt="Automatic PCB Drilling Machine" />
             </div>
-            <div class="hero-slide" data-slide="2">
-              <img src="assets/img/hero/table-top-pcb-drilling.webp?v=3" alt="Table-Top PCB Drilling Machine" />
-              <span class="hero-product-caption">Table-Top PCB Drilling Machine</span>
+            <div class="ck-hero-slide">
+              <img src="assets/img/hero/table-top-pcb-drilling.webp" alt="Table Top PCB Drilling Machine" />
             </div>
-            <div class="hero-slide" data-slide="3">
-              <img src="assets/img/hero/three-spindle-cnc-pcb-drilling.webp?v=3"
-                alt="Three-Spindle CNC PCB Drilling Machine" />
-              <span class="hero-product-caption">Three-Spindle CNC PCB Drilling Machine</span>
+            <div class="ck-hero-slide">
+              <img src="assets/img/hero/three-spindle-cnc-pcb-drilling.webp" alt="Automatic PCB Drilling Machine" />
             </div>
           </div>
-
-          <div class="hero-dots" id="hero-dots" role="tablist" aria-label="Hero product slides">
-            <button class="hero-dot active" data-slide="0" aria-label="2-Spindle PCB Drilling Machine"></button>
-            <button class="hero-dot" data-slide="1" aria-label="3-Spindle CNC PCB Drilling Machine"></button>
-            <button class="hero-dot" data-slide="2" aria-label="Table-Top PCB Drilling Machine"></button>
-            <button class="hero-dot" data-slide="3" aria-label="Three-Spindle CNC PCB Drilling Machine"></button>
+          <div class="ck-hero-dots" id="ck-hero-dots" aria-label="Hero machine slides">
+            <button type="button" class="ck-hero-dot active" data-slide="0" aria-label="Slide 1"></button>
+            <button type="button" class="ck-hero-dot" data-slide="1" aria-label="Slide 2"></button>
+            <button type="button" class="ck-hero-dot" data-slide="2" aria-label="Slide 3"></button>
+            <button type="button" class="ck-hero-dot" data-slide="3" aria-label="Slide 4"></button>
           </div>
         </div>
-      </div>
-
-      <!-- Layered Animated Ocean SVG Waves -->
-      <div class="wave-divider wave-bottom" aria-hidden="true">
-        <svg class="waves-svg" viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
-          <defs>
-            <path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
-          </defs>
-          <g class="wave-parallax">
-            <use xlink:href="#gentle-wave" x="48" y="0" fill="rgba(56, 182, 255, 0.25)" />
-            <use xlink:href="#gentle-wave" x="48" y="3" fill="rgba(30, 111, 217, 0.35)" />
-            <use xlink:href="#gentle-wave" x="48" y="5" fill="rgba(255, 255, 255, 0.7)" />
-            <use xlink:href="#gentle-wave" x="48" y="7" fill="#FFFFFF" />
-          </g>
-        </svg>
       </div>
     </section>
 
     <!-- =========================================================
-         D. ABOUT US
+         5. ABOUT OCEAN PCB MACHINERY
          ========================================================= -->
-    <section id="about" class="section about-section">
+    <section id="about" class="section about-section ck-section-alt">
       <div class="container">
         <div class="about-grid">
           <div class="about-content reveal-fade-left">
@@ -271,380 +239,19 @@
             </p>
             <p class="about-text">
               From ultra-fine-pitch CNC drilling and high-speed depaneling routers to automated chemical etching lines,
-              vacuum lamination presses, and AI-assisted AOI inspection systems, every machine is built for nonstop
+              vacuum lamination presses, and surface-finishing systems, every machine is built for nonstop
               industrial operation, minimal scrap, and rapid ROI.
             </p>
           </div>
 
           <div class="about-visual reveal-fade-right">
             <div class="about-image-frame">
-              <!-- REPLACE IMAGE: Replace with your factory / CNC machine photo -->
               <img src="assets/img/about-machines-showcase.webp"
                 alt="OCEAN PCB MACHINERY PCB manufacturing equipment lineup" loading="lazy" />
               <div class="about-circuit-overlay" aria-hidden="true"></div>
-
-            </div>
-          </div>
-        </div>
-
-        <!-- Animated Circuit-Line Divider -->
-        <div class="circuit-divider reveal-fade-up" aria-hidden="true">
-          <span class="circuit-node"></span>
-          <span class="circuit-line"></span>
-          <span class="circuit-center-icon"><i class="fa-solid fa-microchip"></i></span>
-          <span class="circuit-line"></span>
-          <span class="circuit-node"></span>
-        </div>
-      </div>
-    </section>
-
-    <!-- =========================================================
-         E. PRODUCTS / MACHINES
-         ========================================================= -->
-    <section id="products" class="section section-alt products-section">
-      <div class="container">
-        <div class="section-header reveal-fade-up">
-          <span class="section-tag">OUR MACHINERY PORTFOLIO</span>
-          <h2 class="section-title">High-Precision PCB Manufacturing Systems</h2>
-
-        </div>
-
-        <!-- Products Infinite Carousel -->
-        <div class="products-carousel-wrap" id="products-carousel">
-          <div class="products-carousel-viewport">
-            <div class="products-grid products-carousel-track" id="products-grid">
-              <a href="2-spindle-pcb-drilling-machine.html" class="product-card reveal-fade-up" data-category="drilling"
-                data-product-id="2-spindle-pcb-drilling-machine-2">
-                <div class="product-img-wrap">
-                  <img src="assets/img/2-spindle-pcb-drilling-machine-2.webp" alt="2-Spindle PCB Drilling Machine"
-                    loading="lazy" />
-                </div>
-                <div class="product-body">
-                  <h3 class="product-title">2-Spindle PCB Drilling Machine</h3>
-                </div>
-              </a>
-
-              <a href="automatic-pcb-drilling-machine.html" class="product-card reveal-fade-up" data-category="drilling"
-                data-product-id="automatic-pcb-drilling-machine-2">
-                <div class="product-img-wrap">
-                  <img src="assets/img/automatic-pcb-drilling-machine-2.webp" alt="Automatic PCB Drilling Machine"
-                    loading="lazy" />
-                </div>
-                <div class="product-body">
-                  <h3 class="product-title">Automatic PCB Drilling Machine</h3>
-                </div>
-              </a>
-
-              <a href="automatic-tool-change-pcb-drilling-and-routing-machine.html" class="product-card reveal-fade-up"
-                data-category="drilling" data-product-id="automatic-tool-change-pcb-drilling-and-routing-machine-1">
-                <div class="product-img-wrap">
-                  <img src="assets/img/automatic-tool-change-pcb-drilling-and-routing-machine-1.webp"
-                    alt="Automatic Tool Change PCB Drilling and Routing Machine" loading="lazy" />
-                </div>
-                <div class="product-body">
-                  <h3 class="product-title">Automatic Tool Change PCB Drilling and Routing Machine</h3>
-                </div>
-              </a>
-
-              <a href="cnc-pcb-drilling-machine.html" class="product-card reveal-fade-up" data-category="drilling"
-                data-product-id="cnc-pcb-drilling-machine-1">
-                <div class="product-img-wrap">
-                  <img src="assets/img/cnc-pcb-drilling-machine-1.webp?v=2" alt="CNC PCB Drilling Machine"
-                    loading="lazy" />
-                </div>
-                <div class="product-body">
-                  <h3 class="product-title">CNC PCB Drilling Machine</h3>
-                </div>
-              </a>
-
-              <a href="double-spindle-pcb-drilling-machine.html" class="product-card reveal-fade-up"
-                data-category="drilling" data-product-id="double-spindle-pcb-drilling-machine-2">
-                <div class="product-img-wrap">
-                  <img src="assets/img/double-spindle-pcb-drilling-machine-2.webp"
-                    alt="Double Spindle PCB Drilling Machine" loading="lazy" />
-                </div>
-                <div class="product-body">
-                  <h3 class="product-title">Double Spindle PCB Drilling Machine</h3>
-                </div>
-              </a>
-
-              <a href="multi-spindle-pcb-drilling-machine.html" class="product-card reveal-fade-up"
-                data-category="drilling" data-product-id="multi-spindle-pcb-drilling-machine-2">
-                <div class="product-img-wrap">
-                  <img src="assets/img/multi-spindle-pcb-drilling-machine-2.webp"
-                    alt="Multi Spindle PCB Drilling Machine" loading="lazy" />
-                </div>
-                <div class="product-body">
-                  <h3 class="product-title">Multi Spindle PCB Drilling Machine</h3>
-                </div>
-              </a>
-
-              <a href="pcb-drilling-machine.html" class="product-card reveal-fade-up" data-category="drilling"
-                data-product-id="pcb-drilling-machine-2">
-                <div class="product-img-wrap">
-                  <img src="assets/img/pcb-drilling-machine-2.webp" alt="PCB Drilling Machine" loading="lazy" />
-                </div>
-                <div class="product-body">
-                  <h3 class="product-title">PCB Drilling Machine</h3>
-                </div>
-              </a>
-
-              <a href="pcb-routing-machine.html" class="product-card reveal-fade-up" data-category="routing"
-                data-product-id="pcb-routing-machine-1">
-                <div class="product-img-wrap">
-                  <img src="assets/img/pcb-routing-machine-1.webp" alt="PCB Routing Machine" loading="lazy" />
-                </div>
-                <div class="product-body">
-                  <h3 class="product-title">PCB Routing Machine</h3>
-                </div>
-              </a>
-
-              <a href="single-spindle-pcb-drilling-machine.html" class="product-card reveal-fade-up"
-                data-category="drilling" data-product-id="single-spindle-pcb-drilling-machine-1">
-                <div class="product-img-wrap">
-                  <img src="assets/img/single-spindle-pcb-drilling-machine-1.webp"
-                    alt="Single Spindle PCB Drilling Machine" loading="lazy" />
-                </div>
-                <div class="product-body">
-                  <h3 class="product-title">Single Spindle PCB Drilling Machine</h3>
-                </div>
-              </a>
-
-              <a href="table-top-pcb-drilling-machine.html" class="product-card reveal-fade-up" data-category="drilling"
-                data-product-id="table-top-pcb-drilling-machine-4">
-                <div class="product-img-wrap">
-                  <img src="assets/img/table-top-pcb-drilling-machine-4.webp?v=2" alt="Table Top PCB Drilling Machine"
-                    loading="lazy" />
-                </div>
-                <div class="product-body">
-                  <h3 class="product-title">Table Top PCB Drilling Machine</h3>
-                </div>
-              </a>
-
-              <a href="three-spindle-cnc-pcb-drilling-machine.html" class="product-card reveal-fade-up"
-                data-category="drilling" data-product-id="three-spindle-cnc-pcb-drilling-machine-3">
-                <div class="product-img-wrap">
-                  <img src="assets/img/three-spindle-cnc-pcb-drilling-machine-3.webp"
-                    alt="Three Spindle CNC PCB Drilling Machine" loading="lazy" />
-                </div>
-                <div class="product-body">
-                  <h3 class="product-title">Three Spindle CNC PCB Drilling Machine</h3>
-                </div>
-              </a>
-            </div>
-          </div>
-
-          <div class="products-carousel-nav">
-            <button type="button" class="prod-nav-btn" id="prod-prev" aria-label="Previous product">
-              <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
-            </button>
-            <button type="button" class="prod-nav-btn" id="prod-next" aria-label="Next product">
-              <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
-            </button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =========================================================
-         E2. KINETIC MOTION SHOWCASE (VIDEO-INSPIRED ANIMATION BAND)
-         ========================================================= -->
-    <section id="motion-showcase" class="section motion-showcase" aria-label="Interactive Precision Motion Showcase">
-      <div class="motion-aurora motion-aurora-1" aria-hidden="true"></div>
-      <div class="motion-aurora motion-aurora-2" aria-hidden="true"></div>
-
-      <!-- 1. Kinetic Oversized Horizontal Marquee -->
-      <div class="kinetic-marquee" aria-hidden="true">
-        <div class="kinetic-marquee-track">
-          <span>MICRON PRECISION FOR <em>24+ LAYER BOARDS</em> &amp; ZERO-DEFECT LINES</span>
-          <span class="km-dot"></span>
-          <span>MICRON PRECISION FOR <em>24+ LAYER BOARDS</em> &amp; ZERO-DEFECT LINES</span>
-          <span class="km-dot"></span>
-        </div>
-      </div>
-
-      <div class="container">
-        <!-- 2. Staggered Floating Metric Nodes Constellation -->
-        <div class="constellation-wrap reveal-blur-zoom">
-          <div class="constellation-header">
-            <span class="section-tag light">REAL-TIME FACTORY TELEMETRY</span>
-            <h2 class="section-title light">Engineered for High-Yield Global Production</h2>
-          </div>
-
-          <div class="metric-constellation">
-            <svg class="constellation-lines" viewBox="0 0 1000 320" preserveAspectRatio="none" aria-hidden="true">
-              <path class="c-line" fill="none" d="M120,90 C280,40 360,210 500,140 C660,70 740,240 880,120" />
-              <path class="c-line c-line-alt" fill="none"
-                d="M160,230 C320,260 440,80 620,190 C740,260 830,90 910,210" />
-            </svg>
-
-            <div class="metric-node node-1 reveal-blur-zoom" data-delay="0">
-              <span class="node-pulse"></span>
-              <div class="node-val">±5 μm</div>
-              <div class="node-label">CNC Drilling Repeatability</div>
-            </div>
-
-            <div class="metric-node node-2 reveal-blur-zoom" data-delay="120">
-              <span class="node-pulse"></span>
-              <div class="node-val"><span class="counter" data-target="500">0</span>+</div>
-              <div class="node-label">Automated Lines Commissioned</div>
-            </div>
-
-            <div class="metric-node node-3 reveal-blur-zoom" data-delay="240">
-              <span class="node-pulse"></span>
-              <div class="node-val"><span class="counter" data-target="30">0</span>+</div>
-              <div class="node-label">Countries Powered 24/7</div>
-            </div>
-
-            <div class="metric-node node-4 reveal-blur-zoom" data-delay="360">
-              <span class="node-pulse"></span>
-              <div class="node-val">99.8%</div>
-              <div class="node-label">Continuous Shift Uptime</div>
-            </div>
-          </div>
-        </div>
-
-        <!-- 3. Vertical Echo Typography Stack + 3D Glowing Orbital Ring -->
-        <div class="echo-orbital-grid">
-          <div class="echo-stack reveal-blur-zoom" id="echo-stack">
-            <div class="echo-line echo-fade-1">Scale Your Output</div>
-            <div class="echo-line echo-fade-2">Scale Your Output</div>
-            <div class="echo-line echo-active">Scale Your Output</div>
-            <div class="echo-line echo-fade-3">Scale Your Output</div>
-            <div class="echo-line echo-fade-4">Scale Your Output</div>
-            <p class="echo-subtext">
-              Stop losing yield to thermal drift and manual alignment. Switch to closed-loop automated PCB lines built
-              for nonstop ROI.
-            </p>
-          </div>
-
-          <div class="orbital-stage reveal-blur-zoom" aria-hidden="true">
-            <div class="orbital-glow"></div>
-            <div class="orbital-ring ring-outer"></div>
-            <div class="orbital-ring ring-mid"></div>
-            <div class="orbital-ring ring-inner"></div>
-            <div class="orbital-core">
-              <i class="fa-solid fa-microchip"></i>
-              <span>SMART PCB</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- 4. 3D Tilted Interactive "How Does It Work?" Console -->
-        <div class="how-works-showcase reveal-blur-zoom" id="how-works-showcase">
-          <div class="how-works-head">
-            <span class="section-tag light">TURNKEY AUTOMATION</span>
-            <h2 class="section-title light">How Does It Work?</h2>
-          </div>
-
-          <div class="how-works-tabs" role="tablist" aria-label="Production automation workflow steps">
-            <button class="hw-tab active" data-hw="0" role="tab" aria-selected="true">
-              <span class="hw-step-idx">01</span>
-              <span>CAM &amp; DFM Sync</span>
-            </button>
-            <button class="hw-tab" data-hw="1" role="tab" aria-selected="false">
-              <span class="hw-step-idx">02</span>
-              <span>200K RPM Drilling</span>
-            </button>
-            <button class="hw-tab" data-hw="2" role="tab" aria-selected="false">
-              <span class="hw-step-idx">03</span>
-              <span>Etch &amp; Vacuum Press</span>
-            </button>
-            <button class="hw-tab" data-hw="3" role="tab" aria-selected="false">
-              <span class="hw-step-idx">04</span>
-              <span>AI AOI Verification</span>
-            </button>
-            <div class="hw-progress-bar"><span id="hw-progress-fill"></span></div>
-          </div>
-
-          <div class="hw-stage-perspective">
-            <div class="hw-console-card" id="hw-console-card">
-              <div class="hw-sweep-beam" aria-hidden="true"></div>
-              <div class="hw-console-topbar">
-                <div class="hw-dots"><span></span><span></span><span></span></div>
-                <span class="hw-status-pill"><span class="pulse-dot"></span> LIVE MES TELEMETRY</span>
-              </div>
-
-              <div class="hw-panels">
-                <div class="hw-panel active" data-hw-panel="0">
-                  <div class="hw-panel-copy">
-                    <span class="hw-kicker">STAGE 01 • DIGITAL TWIN</span>
-                    <h3>Automated Gerber &amp; DFM Toolpath Calibration</h3>
-                    <p>Upload Gerber/ODB++ files directly to the line controller. Built-in compensation algorithms
-                      adjust scale factors for multilayer thermal expansion before the first hole is drilled.</p>
-                    <div class="hw-metrics-mini">
-                      <div><strong>0.4s</strong><span>Panel Alignment</span></div>
-                      <div><strong>MES / SECS</strong><span>Factory Protocol</span></div>
-                    </div>
-                  </div>
-                  <div class="hw-panel-visual">
-                    <div class="hw-radar-ui">
-                      <div class="radar-ring"></div>
-                      <div class="radar-sweep"></div>
-                      <i class="fa-solid fa-compass-drafting"></i>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="hw-panel" data-hw-panel="1">
-                  <div class="hw-panel-copy">
-                    <span class="hw-kicker">STAGE 02 • MICRO-VIA PRECISION</span>
-                    <h3>6-Spindle Air-Bearing CNC Drilling at 200,000 RPM</h3>
-                    <p>Linear magnetic motors glide across a thermally stabilized granite bed, executing micro-via
-                      arrays with real-time broken-bit laser detection and zero mechanical backlash.</p>
-                    <div class="hw-metrics-mini">
-                      <div><strong>±0.005 mm</strong><span>Accuracy</span></div>
-                      <div><strong>200K RPM</strong><span>Spindle Speed</span></div>
-                    </div>
-                  </div>
-                  <div class="hw-panel-visual">
-                    <div class="hw-radar-ui">
-                      <div class="radar-ring"></div>
-                      <div class="radar-sweep"></div>
-                      <i class="fa-solid fa-crosshairs"></i>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="hw-panel" data-hw-panel="2">
-                  <div class="hw-panel-copy">
-                    <span class="hw-kicker">STAGE 03 • CLOSED-LOOP BONDING</span>
-                    <h3>Fine-Line Spray Etching &amp; ≤1 mbar Vacuum Press</h3>
-                    <p>Automated ORP &amp; copper dosing holds 25/25 μm trace geometry while multi-daylight vacuum
-                      lamination eliminates air voids across 24+ layer rigid-flex stacks.</p>
-                    <div class="hw-metrics-mini">
-                      <div><strong>≤ 1 mbar</strong><span>Vacuum Chamber</span></div>
-                      <div><strong>±1.5 °C</strong><span>Platen Uniformity</span></div>
-                    </div>
-                  </div>
-                  <div class="hw-panel-visual">
-                    <div class="hw-radar-ui">
-                      <div class="radar-ring"></div>
-                      <div class="radar-sweep"></div>
-                      <i class="fa-solid fa-layer-group"></i>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="hw-panel" data-hw-panel="3">
-                  <div class="hw-panel-copy">
-                    <span class="hw-kicker">STAGE 04 • ZERO-DEFECT SIGN-OFF</span>
-                    <h3>25MP Dual-Side AI Optical Inspection &amp; Traceability</h3>
-                    <p>Deep-learning vision inspects every trace, pad, and solder joint in milliseconds, tagging panel
-                      serials and exporting ISO 9001 quality certificates automatically.</p>
-                    <div class="hw-metrics-mini">
-                      <div><strong>98.5%+</strong><span>First-Pass Yield</span></div>
-                      <div><strong>25 MP</strong><span>Telecentric Optics</span></div>
-                    </div>
-                  </div>
-                  <div class="hw-panel-visual">
-                    <div class="hw-radar-ui">
-                      <div class="radar-ring"></div>
-                      <div class="radar-sweep"></div>
-                      <i class="fa-solid fa-eye"></i>
-                    </div>
-                  </div>
-                </div>
+              <div class="about-floating-badge glass-card">
+                <span class="badge-num">99.8%</span>
+                <span class="badge-txt">Operational Uptime Across Installed Lines</span>
               </div>
             </div>
           </div>
@@ -653,12 +260,258 @@
     </section>
 
     <!-- =========================================================
-         F. TECHNOLOGY / PROCESS TIMELINE
+         2. INTEGRATED AUTOMATION STACK (OUR PRODUCTS)
          ========================================================= -->
-    <section id="technology" class="section technology-section">
+    <section id="products" class="ck-section">
+      <div class="container">
+        <div class="ck-header reveal-fade-up">
+          <span class="ck-kicker"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> Product Lineup</span>
+          <h2 class="ck-title">Integrated Automation Stack</h2>
+          <p class="ck-subtitle">
+            From high-throughput CNC drilling and routing to conveyorized chemical etching and roller tinning—built with OCEAN PCB MACHINERY engineering.
+          </p>
+        </div>
+
+        <div class="ck-stack-grid">
+          <a href="automatic-pcb-drilling-machine.html" class="ck-machine-card reveal-fade-up">
+            <div class="ck-machine-thumb">
+              <span class="ck-machine-cat">CNC Drilling</span>
+              <img src="assets/img/automatic-pcb-drilling-machine-2.webp" alt="Automatic PCB Drilling Machine" loading="lazy" />
+            </div>
+            <div class="ck-machine-body">
+              <h3>Automatic PCB Drilling Machine</h3>
+              <p>60,000 RPM spindle CNC drilling &amp; routing system delivering up to 400,000 drills per day.</p>
+              <span class="ck-machine-link">View Specifications <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+            </div>
+          </a>
+
+          <a href="2-spindle-pcb-drilling-machine.html" class="ck-machine-card reveal-fade-up">
+            <div class="ck-machine-thumb">
+              <span class="ck-machine-cat">CNC Drilling</span>
+              <img src="assets/img/2-spindle-pcb-drilling-machine-2.webp" alt="2-Spindle PCB Drilling Machine" loading="lazy" />
+            </div>
+            <div class="ck-machine-body">
+              <h3>2-Spindle PCB Drilling Machine</h3>
+              <p>Dual-spindle CNC drilling architecture engineered for parallel high-volume PCB production.</p>
+              <span class="ck-machine-link">View Specifications <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+            </div>
+          </a>
+
+          <a href="three-spindle-cnc-pcb-drilling-machine.html" class="ck-machine-card reveal-fade-up">
+            <div class="ck-machine-thumb">
+              <span class="ck-machine-cat">CNC Drilling</span>
+              <img src="assets/img/three-spindle-cnc-pcb-drilling-machine-3.webp" alt="Three Spindle CNC PCB Drilling Machine" loading="lazy" />
+            </div>
+            <div class="ck-machine-body">
+              <h3>Three Spindle CNC PCB Drilling Machine</h3>
+              <p>5.0 kW enclosed 3-spindle CNC drilling center with 60,000 RPM spindles and servo motion.</p>
+              <span class="ck-machine-link">View Specifications <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+            </div>
+          </a>
+
+          <a href="pcb-router.html" class="ck-machine-card reveal-fade-up">
+            <div class="ck-machine-thumb">
+              <span class="ck-machine-cat">PCB Routing</span>
+              <img src="assets/img/pcb-router-1.webp" alt="PCB Router" loading="lazy" />
+            </div>
+            <div class="ck-machine-body">
+              <h3>PCB Router</h3>
+              <p>3-axis SM800N precision depaneling router with pin fixture clamping and 60,000 RPM spindle.</p>
+              <span class="ck-machine-link">View Specifications <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+            </div>
+          </a>
+
+          <a href="pcb-etching-machine.html" class="ck-machine-card reveal-fade-up">
+            <div class="ck-machine-thumb">
+              <span class="ck-machine-cat">Etching &amp; Processing</span>
+              <img src="assets/img/pcb-etching-machine-1.webp?v=2" alt="PCB Etching Machine" loading="lazy" />
+            </div>
+            <div class="ck-machine-body">
+              <h3>PCB Etching Machine</h3>
+              <p>Conveyorized 400 mm automatic ferric chloride etching system for crisp PCB track definition.</p>
+              <span class="ck-machine-link">View Specifications <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+            </div>
+          </a>
+
+          <a href="pcb-roller-tinning-machine.html" class="ck-machine-card reveal-fade-up">
+            <div class="ck-machine-thumb">
+              <span class="ck-machine-cat">Etching &amp; Processing</span>
+              <img src="assets/img/pcb-roller-tinning-machine-1.webp?v=4" alt="PCB Roller Tinning Machine" loading="lazy" />
+            </div>
+            <div class="ck-machine-body">
+              <h3>PCB Roller Tinning Machine</h3>
+              <p>Stainless steel roller tinning unit with 300 mm strip width and digital temperature controller.</p>
+              <span class="ck-machine-link">View Specifications <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+            </div>
+          </a>
+        </div>
+
+        <div class="ck-stack-footer">
+          <a href="products.html" class="btn btn-primary ripple-btn">
+            <span>Browse Full Catalog (32 Machines)</span>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. THE OCEAN ADVANTAGE (6-CARD GRID)
+         ========================================================= -->
+    <section class="ck-section ck-section-alt">
+      <div class="container">
+        <div class="ck-header reveal-fade-up">
+          <span class="ck-kicker"><i class="fa-solid fa-award" aria-hidden="true"></i> Why Choose Us</span>
+          <h2 class="ck-title">The OCEAN Advantage</h2>
+          <p class="ck-subtitle">
+            Engineered in India for continuous industrial shifts—combining rigid mechanical builds with precision motion control.
+          </p>
+        </div>
+
+        <div class="ck-adv-grid">
+          <div class="ck-adv-card reveal-fade-up">
+            <div class="ck-adv-icon"><i class="fa-solid fa-crosshairs" aria-hidden="true"></i></div>
+            <h3>Micron Accuracy</h3>
+            <p>Precision ball-screw and linear guideway motion delivering &plusmn;15 &micro;m positioning repeatability.</p>
+          </div>
+          <div class="ck-adv-card reveal-fade-up">
+            <div class="ck-adv-icon"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></div>
+            <h3>Total Reliability</h3>
+            <p>Heavy MS and cast-iron structures built for continuous multi-shift factory operation.</p>
+          </div>
+          <div class="ck-adv-card reveal-fade-up">
+            <div class="ck-adv-icon"><i class="fa-solid fa-sliders" aria-hidden="true"></i></div>
+            <h3>Quality Control</h3>
+            <p>Every machine is calibrated and trial-tested before dispatch for consistent board quality.</p>
+          </div>
+          <div class="ck-adv-card reveal-fade-up">
+            <div class="ck-adv-icon"><i class="fa-solid fa-headset" aria-hidden="true"></i></div>
+            <h3>24/7 Support</h3>
+            <p>Dedicated engineering assistance, spare parts availability, and rapid remote diagnostics.</p>
+          </div>
+          <div class="ck-adv-card reveal-fade-up">
+            <div class="ck-adv-icon"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></div>
+            <h3>Cost Effective</h3>
+            <p>High-throughput spindles and low power consumption for fast return on investment.</p>
+          </div>
+          <div class="ck-adv-card reveal-fade-up">
+            <div class="ck-adv-icon"><i class="fa-solid fa-certificate" aria-hidden="true"></i></div>
+            <h3>ISO Compliance</h3>
+            <p>Manufactured under strict industrial safety and quality standards with Made-in-India reliability.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. FLAGSHIP MACHINE SPOTLIGHT (INTERACTIVE TABS)
+         ========================================================= -->
+    <section class="ck-section">
+      <div class="container">
+        <div class="ck-header reveal-fade-up">
+          <span class="ck-kicker"><i class="fa-solid fa-microchip" aria-hidden="true"></i> Machine Spotlight</span>
+          <h2 class="ck-title">Explore Flagship Systems</h2>
+          <p class="ck-subtitle">
+            Select a machine below to inspect its core specifications and production capabilities.
+          </p>
+        </div>
+
+        <div class="ck-spotlight-tabs" role="tablist">
+          <button type="button" class="ck-spot-tab active" data-spot="0">Automatic PCB Drilling</button>
+          <button type="button" class="ck-spot-tab" data-spot="1">Three Spindle CNC</button>
+          <button type="button" class="ck-spot-tab" data-spot="2">PCB Router</button>
+          <button type="button" class="ck-spot-tab" data-spot="3">PCB Etching Machine</button>
+        </div>
+
+        <div class="ck-spot-panel active" data-spot-panel="0">
+          <div class="ck-spot-media">
+            <img src="assets/img/automatic-pcb-drilling-machine-2.webp" alt="Automatic PCB Drilling Machine" loading="lazy" />
+          </div>
+          <div class="ck-spot-info">
+            <h3>Automatic PCB Drilling Machine</h3>
+            <p>CNC PCB drilling and routing system equipped with a 60,000 RPM spindle, servo motion, and standard dowel pin fixturing for up to 400,000 drills per day.</p>
+            <ul class="ck-spot-specs">
+              <li><i class="fa-solid fa-circle-check"></i> Spindle Speed: 60,000 RPM</li>
+              <li><i class="fa-solid fa-circle-check"></i> Table Size: 300 &times; 300 mm</li>
+              <li><i class="fa-solid fa-circle-check"></i> Hit Rate: 100–120 Hits/Min</li>
+              <li><i class="fa-solid fa-circle-check"></i> Precision: 15 Microns</li>
+            </ul>
+            <a href="automatic-pcb-drilling-machine.html" class="btn btn-primary ripple-btn">
+              <span>Inspect Full Datasheet</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="ck-spot-panel" data-spot-panel="1">
+          <div class="ck-spot-media">
+            <img src="assets/img/three-spindle-cnc-pcb-drilling-machine-3.webp" alt="Three Spindle CNC PCB Drilling Machine" loading="lazy" />
+          </div>
+          <div class="ck-spot-info">
+            <h3>Three Spindle CNC PCB Drilling Machine</h3>
+            <p>High-volume 3-spindle enclosed CNC drilling center delivering parallel multi-board drilling with linear guideways, precision ball screws, and servo drives.</p>
+            <ul class="ck-spot-specs">
+              <li><i class="fa-solid fa-circle-check"></i> Number of Spindles: Three</li>
+              <li><i class="fa-solid fa-circle-check"></i> Power Rating: 5.0 kW</li>
+              <li><i class="fa-solid fa-circle-check"></i> Spindle Speed: 60,000 RPM</li>
+              <li><i class="fa-solid fa-circle-check"></i> Capacity: 28 mm/min</li>
+            </ul>
+            <a href="three-spindle-cnc-pcb-drilling-machine.html" class="btn btn-primary ripple-btn">
+              <span>Inspect Full Datasheet</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="ck-spot-panel" data-spot-panel="2">
+          <div class="ck-spot-media">
+            <img src="assets/img/pcb-router-1.webp" alt="PCB Router" loading="lazy" />
+          </div>
+          <div class="ck-spot-info">
+            <h3>PCB Router (Model SM800N)</h3>
+            <p>3-axis automatic PCB depaneling router engineered for clean, stress-free board separation using pin fixture clamping and a 60,000 RPM spindle.</p>
+            <ul class="ck-spot-specs">
+              <li><i class="fa-solid fa-circle-check"></i> Working Area: 300 &times; 300 mm</li>
+              <li><i class="fa-solid fa-circle-check"></i> Max PCB Thickness: 3.2 mm</li>
+              <li><i class="fa-solid fa-circle-check"></i> Axis Count: 3 Axis</li>
+              <li><i class="fa-solid fa-circle-check"></i> Max Speed: 20 m/min</li>
+            </ul>
+            <a href="pcb-router.html" class="btn btn-primary ripple-btn">
+              <span>Inspect Full Datasheet</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="ck-spot-panel" data-spot-panel="3">
+          <div class="ck-spot-media">
+            <img src="assets/img/pcb-etching-machine-1.webp?v=2" alt="PCB Etching Machine" loading="lazy" />
+          </div>
+          <div class="ck-spot-info">
+            <h3>PCB Etching Machine</h3>
+            <p>Conveyorized automatic ferric chloride etching line with electric heating and digital temperature control for uniform copper track etching.</p>
+            <ul class="ck-spot-specs">
+              <li><i class="fa-solid fa-circle-check"></i> Working Width: 400 mm</li>
+              <li><i class="fa-solid fa-circle-check"></i> Machine Type: Conveyorized</li>
+              <li><i class="fa-solid fa-circle-check"></i> Capacity: 10 inch/min</li>
+              <li><i class="fa-solid fa-circle-check"></i> Power Rating: 5 kW / 415V</li>
+            </ul>
+            <a href="pcb-etching-machine.html" class="btn btn-primary ripple-btn">
+              <span>Inspect Full Datasheet</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. 7-STAGE PCB PRODUCTION PIPELINE (SINGLE-LINE TRACK)
+         ========================================================= -->
+    <section class="section process-section">
       <div class="container">
         <div class="section-header reveal-fade-up">
-          <span class="section-tag">END-TO-END WORKFLOW</span>
+          <span class="section-tag">END-TO-END PCB LINE</span>
           <h2 class="section-title">Intelligent PCB Production Technology</h2>
           <p class="section-desc">
             Every OCEAN machine synchronizes seamlessly across the 7-stage PCB manufacturing pipeline, connected by
@@ -667,7 +520,6 @@
         </div>
 
         <div class="timeline-wrapper" id="process-timeline">
-          <!-- Progressive Drawing Circuit Track -->
           <div class="timeline-track" aria-hidden="true">
             <div class="timeline-track-fill" id="timeline-track-fill"></div>
           </div>
@@ -681,58 +533,52 @@
                 <p>CAM/Gerber optimization &amp; automated DFM toolpath generation.</p>
               </div>
             </div>
-
             <div class="timeline-step" data-step="2">
               <div class="step-node"><i class="fa-solid fa-crosshairs"></i></div>
               <div class="step-content">
                 <span class="step-num">02</span>
                 <h3>Drilling</h3>
-                <p>200k RPM micro-via &amp; through-hole CNC drilling with laser depth control.</p>
+                <p>60,000 RPM CNC micro-via &amp; through-hole drilling with precision fixturing.</p>
               </div>
             </div>
-
             <div class="timeline-step" data-step="3">
               <div class="step-node"><i class="fa-solid fa-bolt"></i></div>
               <div class="step-content">
                 <span class="step-num">03</span>
                 <h3>Plating</h3>
-                <p>Uniform copper electroplating for high-aspect-ratio conductive vias.</p>
+                <p>Electroless PTH &amp; copper plating for uniform conductive vias.</p>
               </div>
             </div>
-
             <div class="timeline-step" data-step="4">
               <div class="step-node"><i class="fa-solid fa-flask"></i></div>
               <div class="step-content">
                 <span class="step-num">04</span>
                 <h3>Etching</h3>
-                <p>Vacuum spray etching with closed-loop chemical regeneration.</p>
+                <p>Conveyorized spray etching, developing &amp; tin stripping lines.</p>
               </div>
             </div>
-
             <div class="timeline-step" data-step="5">
               <div class="step-node"><i class="fa-solid fa-layer-group"></i></div>
               <div class="step-content">
                 <span class="step-num">05</span>
                 <h3>Lamination</h3>
-                <p>Multi-daylight vacuum hot pressing for void-free multilayer bonding.</p>
+                <p>Precision brushing, hot air curing &amp; roller tinning finishing.</p>
               </div>
             </div>
-
             <div class="timeline-step" data-step="6">
               <div class="step-node"><i class="fa-solid fa-eye"></i></div>
               <div class="step-content">
                 <span class="step-num">06</span>
-                <h3>Inspection</h3>
-                <p>High-speed telecentric AOI detecting opens, shorts, and mouse-bites.</p>
+                <h3>Routing</h3>
+                <p>High-speed V-grooving &amp; CNC depaneling with zero board stress.</p>
               </div>
             </div>
-
             <div class="timeline-step" data-step="7">
               <div class="step-node"><i class="fa-solid fa-robot"></i></div>
               <div class="step-content">
                 <span class="step-num">07</span>
                 <h3>Assembly</h3>
-                <p>Precision solder paste printing, nitrogen reflow, and clean depaneling.</p>
+                <p>HAL solder leveling &amp; final production-ready board inspection.</p>
               </div>
             </div>
           </div>
@@ -741,111 +587,49 @@
     </section>
 
     <!-- =========================================================
-         H. WHY CHOOSE US (DARK NAVY SECTION WITH WAVE TOP)
+         7. CALCULATE YOUR PRODUCTION ROI
          ========================================================= -->
-    <section id="why-us" class="section why-us-section">
-      <!-- Top Wave Divider -->
-      <div class="wave-divider wave-top-dark" aria-hidden="true">
-        <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
-          <path d="M0,32 C320,90 620,0 960,48 C1200,82 1350,55 1440,32 L1440,0 L0,0 Z" fill="#FFFFFF"></path>
-        </svg>
-      </div>
-
+    <section class="ck-section ck-section-alt">
       <div class="container">
-        <div class="section-header light reveal-blur-zoom">
-          <span class="section-tag">THE OCEAN ADVANTAGE</span>
-          <h2 class="section-title why-animated-title" id="why-animated-title">Why Leading PCB Factories Choose Us</h2>
-          <p class="section-desc">
-            Built to maximize yield, slash power consumption, and guarantee uninterrupted production with global
-            engineering support.
-          </p>
-        </div>
+        <div class="ck-roi-box reveal-fade-up">
+          <div class="ck-roi-controls">
+            <span class="ck-kicker" style="background: rgba(255,255,255,0.14); color: #7dd3fc;">
+              <i class="fa-solid fa-calculator" aria-hidden="true"></i> Production Estimator
+            </span>
+            <h2 class="ck-title" style="color: #ffffff; text-align: left;">Calculate Your ROI</h2>
+            <p style="color: rgba(255,255,255,0.82); margin-bottom: 1.75rem;">
+              Adjust your daily operating hours and spindle count to estimate throughput with OCEAN PCB MACHINERY systems.
+            </p>
 
-        <div class="why-grid">
-          <div class="why-card reveal-fade-up" data-delay="0">
-            <div class="why-icon"><i class="fa-solid fa-bullseye"></i></div>
-            <h3>High Precision</h3>
-            <p>Linear motor drives and granite bases deliver ±5 μm repeatability for HDI &amp; fine-pitch boards.</p>
+            <label for="roi-hours">
+              <span>Operating Hours / Day</span>
+              <span id="roi-hours-val">16 hrs</span>
+            </label>
+            <input type="range" id="roi-hours" min="8" max="24" value="16" />
+
+            <label for="roi-spindles">
+              <span>Active Spindles</span>
+              <span id="roi-spindles-val">2 Spindles</span>
+            </label>
+            <input type="range" id="roi-spindles" min="1" max="4" value="2" />
           </div>
 
-          <div class="why-card reveal-fade-up" data-delay="80">
-            <div class="why-icon"><i class="fa-solid fa-leaf"></i></div>
-            <h3>Energy Efficient</h3>
-            <p>Regenerative servo drives and insulated thermal zones cut plant power draw by up to 35%.</p>
-          </div>
-
-          <div class="why-card reveal-fade-up" data-delay="160">
-            <div class="why-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
-            <h3>Installation &amp; Training</h3>
-            <p>On-site commissioning and hands-on operator certification by factory engineers.</p>
-          </div>
-
-          <div class="why-card reveal-fade-up" data-delay="240">
-            <div class="why-icon"><i class="fa-solid fa-headset"></i></div>
-            <h3>After-Sales Service</h3>
-            <p>24/7 remote diagnostics via secure VPN plus rapid regional field-engineer dispatch.</p>
-          </div>
-
-          <div class="why-card reveal-fade-up" data-delay="320">
-            <div class="why-icon"><i class="fa-solid fa-boxes-stacked"></i></div>
-            <h3>Spare Parts Support</h3>
-            <p>Stocked regional hubs ensure genuine spindles, nozzles, and sensors ship within 24 hours.</p>
-          </div>
-
-          <div class="why-card reveal-fade-up" data-delay="400">
-            <div class="why-icon"><i class="fa-solid fa-sliders"></i></div>
-            <h3>Custom Solutions</h3>
-            <p>Tailored conveyor widths, MES protocols, and turnkey line layouts for your floor plan.</p>
-          </div>
-        </div>
-
-        <!-- Performance Benchmarks: Circular & Linear Progress -->
-        <div class="benchmarks-wrap reveal-fade-up">
-          <div class="circular-benchmarks">
-            <div class="circle-stat">
-              <div class="circle-progress" data-percent="99">
-                <svg viewBox="0 0 120 120">
-                  <circle class="bg" cx="60" cy="60" r="52"></circle>
-                  <circle class="fg" cx="60" cy="60" r="52"></circle>
-                </svg>
-                <span class="circle-value">99.8%</span>
-              </div>
-              <span class="circle-label">Machine Uptime</span>
+          <div class="ck-roi-results">
+            <div class="ck-roi-stat">
+              <span>Estimated Hits / Day</span>
+              <strong id="roi-hits">211,200</strong>
             </div>
-
-            <div class="circle-stat">
-              <div class="circle-progress" data-percent="98">
-                <svg viewBox="0 0 120 120">
-                  <circle class="bg" cx="60" cy="60" r="52"></circle>
-                  <circle class="fg" cx="60" cy="60" r="52"></circle>
-                </svg>
-                <span class="circle-value">98.5%</span>
-              </div>
-              <span class="circle-label">First-Pass Yield</span>
+            <div class="ck-roi-stat">
+              <span>Monthly Capacity</span>
+              <strong id="roi-monthly">5.49M</strong>
             </div>
-          </div>
-
-          <div class="linear-benchmarks">
-            <div class="progress-item">
-              <div class="progress-head">
-                <span>Energy Efficiency Gain vs. Legacy Lines</span>
-                <span>35%</span>
-              </div>
-              <div class="progress-bar"><span class="progress-fill" data-width="85%"></span></div>
+            <div class="ck-roi-stat">
+              <span>Scrap Reduction</span>
+              <strong>Up to 35%</strong>
             </div>
-            <div class="progress-item">
-              <div class="progress-head">
-                <span>Client Reorder &amp; Retention Rate</span>
-                <span>94%</span>
-              </div>
-              <div class="progress-bar"><span class="progress-fill" data-width="94%"></span></div>
-            </div>
-            <div class="progress-item">
-              <div class="progress-head">
-                <span>24-Hour Global Spare Parts Dispatch</span>
-                <span>97%</span>
-              </div>
-              <div class="progress-bar"><span class="progress-fill" data-width="97%"></span></div>
+            <div class="ck-roi-stat">
+              <span>Positioning Repeatability</span>
+              <strong>&plusmn;15 &micro;m</strong>
             </div>
           </div>
         </div>
@@ -853,121 +637,26 @@
     </section>
 
     <!-- =========================================================
-         I. TESTIMONIALS CAROUSEL
+         8. CTA BANNER
          ========================================================= -->
-    <section id="testimonials" class="section testimonials-section">
-      <div class="container">
-        <div class="section-header reveal-fade-up">
-          <span class="section-tag">CLIENT STORIES</span>
-          <h2 class="section-title">Trusted by Global Electronics Leaders</h2>
-        </div>
-
-        <div class="carousel-container reveal-fade-up" id="testimonial-carousel" aria-roledescription="carousel"
-          aria-label="Client Testimonials">
-          <div class="carousel-track" id="carousel-track">
-            <div class="testimonial-slide">
-              <div class="testimonial-card">
-                <div class="stars" aria-label="5 out of 5 stars">
-                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                </div>
-                <p class="quote">
-                  "Integrating three OCEAN CNC Drilling Machines doubled our 12-layer HDI throughput while cutting bit
-                  breakage by 40%. Their commissioning team had us running at full speed in 5 days."
-                </p>
-                <div class="client-info">
-                  <div class="client-avatar">RK</div>
-                  <div>
-                    <h4>Rajesh Kulkarni</h4>
-                    <span>VP of Operations, Apex Circuits Pvt. Ltd.</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="testimonial-slide">
-              <div class="testimonial-card">
-                <div class="stars" aria-label="5 out of 5 stars">
-                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                </div>
-                <p class="quote">
-                  "The Automatic Etching Line and AOI systems from OCEAN PCB MACHINERY transformed our automotive PCB
-                  yield. Trace uniformity down to 25 microns is rock solid across 24-hour shifts."
-                </p>
-                <div class="client-info">
-                  <div class="client-avatar">MH</div>
-                  <div>
-                    <h4>Marcus Hoffmann</h4>
-                    <span>Plant Director, EuroTech Boards GmbH</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="testimonial-slide">
-              <div class="testimonial-card">
-                <div class="stars" aria-label="5 out of 5 stars">
-                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                </div>
-                <p class="quote">
-                  "From custom vacuum lamination presses to nitrogen reflow ovens, OCEAN's after-sales spare parts
-                  support is unmatched. Whenever we need calibration advice, their engineers respond immediately."
-                </p>
-                <div class="client-info">
-                  <div class="client-avatar">SL</div>
-                  <div>
-                    <h4>Sophia Lin</h4>
-                    <span>Head of Engineering, Pacific MicroSystems</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <button class="carousel-btn prev" id="carousel-prev" aria-label="Previous testimonial"><i
-              class="fa-solid fa-chevron-left"></i></button>
-          <button class="carousel-btn next" id="carousel-next" aria-label="Next testimonial"><i
-              class="fa-solid fa-chevron-right"></i></button>
-
-          <div class="carousel-dots" id="carousel-dots" role="tablist" aria-label="Testimonial slides"></div>
+    <section class="cta-banner">
+      <div class="container cta-container reveal-zoom-in">
+        <span class="section-tag light">START YOUR PROJECT</span>
+        <h2>Ready to Upgrade Your PCB Production Line?</h2>
+        <p>Talk with our engineers for tailored machine selection, live trial runs, and custom factory layouts.</p>
+        <div class="cta-actions">
+          <a href="contact.html" class="btn btn-cta-large ripple-btn">
+            <span>Request Custom Quote</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="tel:+919421814848" class="btn btn-outline-white ripple-btn">
+            <i class="fa-solid fa-phone"></i>
+            <span>+91 9421814848</span>
+          </a>
         </div>
       </div>
     </section>
-
-    <!-- =========================================================
-         J. CLIENT / PARTNER LOGOS MARQUEE
-         ========================================================= -->
-    <section class="section-sm section-alt partners-section" aria-label="Trusted Partners">
-      <div class="container">
-        <p class="partners-heading small-caps">POWERING PRODUCTION LINES FOR INDUSTRY LEADERS</p>
-      </div>
-      <div class="marquee">
-        <div class="marquee-track">
-          <div class="partner-logo"><i class="fa-solid fa-microchip"></i><span>VOLTIX CIRCUITS</span></div>
-          <div class="partner-logo"><i class="fa-solid fa-bolt"></i><span>NEXA ELECTRONICS</span></div>
-          <div class="partner-logo"><i class="fa-solid fa-satellite"></i><span>ORBITAL AVIONICS</span></div>
-          <div class="partner-logo"><i class="fa-solid fa-car"></i><span>AUTODRIVE PCB</span></div>
-          <div class="partner-logo"><i class="fa-solid fa-wave-square"></i><span>SINEWAVE TELECOM</span></div>
-          <div class="partner-logo"><i class="fa-solid fa-shield-virus"></i><span>MEDCORE TECH</span></div>
-          <!-- Duplicate set for seamless infinite loop -->
-          <div class="partner-logo" aria-hidden="true"><i class="fa-solid fa-microchip"></i><span>VOLTIX CIRCUITS</span>
-          </div>
-          <div class="partner-logo" aria-hidden="true"><i class="fa-solid fa-bolt"></i><span>NEXA ELECTRONICS</span>
-          </div>
-          <div class="partner-logo" aria-hidden="true"><i class="fa-solid fa-satellite"></i><span>ORBITAL
-              AVIONICS</span></div>
-          <div class="partner-logo" aria-hidden="true"><i class="fa-solid fa-car"></i><span>AUTODRIVE PCB</span></div>
-          <div class="partner-logo" aria-hidden="true"><i class="fa-solid fa-wave-square"></i><span>SINEWAVE
-              TELECOM</span></div>
-          <div class="partner-logo" aria-hidden="true"><i class="fa-solid fa-shield-virus"></i><span>MEDCORE TECH</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-
+  </main>
 
     <!-- =========================================================
        M. FOOTER
@@ -984,7 +673,7 @@
         <div class="footer-grid">
           <div class="footer-brand">
             <div class="footer-logo-wrap">
-              <img src="assets/img/logo.png" alt="OCEAN PCB MACHINERY Logo" width="170" height="47" loading="lazy" />
+              <img src="assets/img/logo.png?v=2" alt="OCEAN PCB MACHINERY Logo" width="170" height="47" loading="lazy" />
             </div>
             <p>
               Precision PCB manufacturing equipment engineered for global electronics factories. Delivering reliability,
@@ -1119,6 +808,98 @@
 
     <!-- Main Script -->
     <script src="assets/js/script.js"></script>
+    <script>
+      (function () {
+        // Hero slide dots + synced animated left text (product name in H1 & product info)
+        var heroContent = [
+          {
+            badge: '2-SPINDLE CNC SERIES \u2022 OCEAN PCB MACHINERY',
+            line1: '2-SPINDLE PCB',
+            line2: 'DRILLING MACHINE',
+            desc: 'Dual 60,000 RPM spindle CNC drilling system engineered for high-speed parallel PCB drilling, precision dowel-pin fixturing, and 400,000+ drills per day.'
+          },
+          {
+            badge: 'AUTOMATIC CNC SERIES \u2022 OCEAN PCB MACHINERY',
+            line1: 'AUTOMATIC PCB',
+            line2: 'DRILLING MACHINE',
+            desc: 'CNC PCB drilling and routing system equipped with 60,000 RPM spindle, 300x300 mm working area, and 400,000 drills per day throughput.'
+          },
+          {
+            badge: 'COMPACT CNC SERIES \u2022 OCEAN PCB MACHINERY',
+            line1: 'TABLE TOP PCB',
+            line2: 'DRILLING MACHINE',
+            desc: 'Compact 60,000 RPM CNC PCB drilling & routing system with 300x300 mm working area, 6.35 mm max drill size, and manual tool change.'
+          },
+          {
+            badge: '3-SPINDLE ENCLOSED SYSTEM \u2022 OCEAN PCB MACHINERY',
+            line1: 'THREE SPINDLE CNC',
+            line2: 'PCB DRILLING MACHINE',
+            desc: '5.0 kW enclosed 3-spindle CNC drilling center with 60,000 RPM spindles, 28 mm/min capacity, and 15-micron servo positioning precision.'
+          }
+        ];
+        var slides = document.querySelectorAll('.ck-hero-slide');
+        var dots = document.querySelectorAll('.ck-hero-dot');
+        var copyBox = document.getElementById('ck-hero-copy');
+        var badgeText = document.getElementById('ck-hero-badge-text');
+        var titleEl = document.getElementById('ck-hero-title');
+        var descEl = document.getElementById('ck-hero-desc');
+        var idx = 0;
+        function showSlide(n) {
+          if (!slides.length) return;
+          idx = (n + slides.length) % slides.length;
+          slides.forEach(function (s, i) { s.classList.toggle('active', i === idx); });
+          dots.forEach(function (d, i) { d.classList.toggle('active', i === idx); });
+          var item = heroContent[idx];
+          if (copyBox && item && badgeText && titleEl && descEl) {
+            copyBox.classList.remove('is-entering');
+            copyBox.classList.add('is-changing');
+            setTimeout(function () {
+              badgeText.textContent = item.badge;
+              titleEl.innerHTML = item.line1 + ' <span>' + item.line2 + '</span>';
+              descEl.textContent = item.desc;
+              copyBox.classList.remove('is-changing');
+              void copyBox.offsetWidth;
+              copyBox.classList.add('is-entering');
+            }, 220);
+          }
+        }
+        dots.forEach(function (d) {
+          d.addEventListener('click', function () { showSlide(Number(d.dataset.slide)); });
+        });
+        if (slides.length > 1) {
+          setInterval(function () { showSlide(idx + 1); }, 4200);
+        }
+
+        // Spotlight tabs
+        var tabs = document.querySelectorAll('.ck-spot-tab');
+        var panels = document.querySelectorAll('.ck-spot-panel');
+        tabs.forEach(function (t) {
+          t.addEventListener('click', function () {
+            var k = t.dataset.spot;
+            tabs.forEach(function (b) { b.classList.toggle('active', b === t); });
+            panels.forEach(function (p) { p.classList.toggle('active', p.dataset.spotPanel === k); });
+          });
+        });
+
+        // ROI calculator
+        var hEl = document.getElementById('roi-hours');
+        var sEl = document.getElementById('roi-spindles');
+        function updateRoi() {
+          if (!hEl || !sEl) return;
+          var h = Number(hEl.value), s = Number(sEl.value);
+          document.getElementById('roi-hours-val').textContent = h + ' hrs';
+          document.getElementById('roi-spindles-val').textContent = s + (s === 1 ? ' Spindle' : ' Spindles');
+          var hits = h * 60 * 110 * s;
+          document.getElementById('roi-hits').textContent = hits.toLocaleString('en-IN');
+          document.getElementById('roi-monthly').textContent = ((hits * 26) / 1000000).toFixed(2) + 'M';
+        }
+        if (hEl && sEl) {
+          hEl.addEventListener('input', updateRoi);
+          sEl.addEventListener('input', updateRoi);
+          updateRoi();
+        }
+      })();
+    </script>
 </body>
 
 </html>

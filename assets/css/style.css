@@ -273,16 +273,16 @@ textarea {
 }
 
 .btn-cta {
-  background: linear-gradient(135deg, var(--circuit-green), var(--light-green));
+  background: linear-gradient(135deg, #0252b9, #1e6fd9);
   color: var(--white);
   padding: 0.72rem 1.4rem;
   font-size: 0.82rem;
-  box-shadow: 0 6px 20px rgba(46, 168, 74, 0.35);
+  box-shadow: 0 6px 20px rgba(2, 82, 185, 0.35);
 }
 
 .btn-cta:hover {
   transform: translateY(-2px);
-  box-shadow: 0 10px 28px rgba(95, 211, 111, 0.55);
+  box-shadow: 0 10px 28px rgba(2, 82, 185, 0.45);
 }
 
 .btn-cta-large {
@@ -435,10 +435,13 @@ a.topbar-item:hover {
 
 .navbar {
   width: 100%;
-  padding: 0.9rem 0;
-  background: linear-gradient(180deg, rgba(7, 27, 82, 0.55) 0%, rgba(7, 27, 82, 0) 100%);
+  padding: 0.72rem 0;
+  background: rgba(255, 255, 255, 0.98);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
   transition: background var(--transition), padding var(--transition), box-shadow var(--transition), border-color var(--transition);
-  border-bottom: 1px solid transparent;
+  border-bottom: 1px solid #e2e8f0;
+  box-shadow: 0 4px 16px rgba(7, 27, 82, 0.06);
 }
 
 .site-header.scrolled .navbar {
@@ -460,10 +463,10 @@ a.topbar-item:hover {
 .logo-badge {
   display: inline-flex;
   align-items: center;
-  background: rgba(255, 255, 255, 0.96);
-  padding: 6px 14px;
-  border-radius: 12px;
-  box-shadow: 0 4px 14px rgba(7, 27, 82, 0.15);
+  background: transparent;
+  padding: 0;
+  border-radius: 0;
+  box-shadow: none;
   transition: box-shadow var(--transition);
 }
 
@@ -497,7 +500,7 @@ a.topbar-item:hover {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  color: rgba(255, 255, 255, 0.9);
+  color: var(--navy);
   position: relative;
   padding: 0.45rem 0;
   display: inline-flex;
@@ -523,7 +526,7 @@ a.topbar-item:hover {
 
 .nav-link:hover,
 .nav-link.active {
-  color: var(--light-green);
+  color: var(--ocean-blue);
 }
 
 .site-header.scrolled .nav-link:hover,
@@ -626,7 +629,7 @@ a.topbar-item:hover {
 .hamburger-line {
   width: 100%;
   height: 2.5px;
-  background: var(--white);
+  background: var(--navy);
   border-radius: 2px;
   transition: transform 0.3s ease, opacity 0.3s ease;
 }
@@ -2694,8 +2697,8 @@ a.topbar-item:hover {
 }
 
 .dock-phone {
-  background: #e11d48;
-  box-shadow: 0 6px 16px rgba(225, 29, 72, 0.35);
+  background: #0252b9;
+  box-shadow: 0 6px 16px rgba(2, 82, 185, 0.35);
 }
 
 .dock-email {
@@ -3016,11 +3019,13 @@ a.topbar-item:hover {
     grid-template-columns: repeat(7, 1fr);
     gap: 0.65rem;
   }
+
   .timeline-track {
     top: 49px;
     left: 5%;
     right: 5%;
   }
+
   .step-node {
     width: 54px;
     height: 54px;
