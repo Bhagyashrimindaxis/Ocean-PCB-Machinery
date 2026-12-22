@@ -202,7 +202,8 @@ textarea {
   will-change: transform;
 }
 
-@media (hover: none), (max-width: 1024px) {
+@media (hover: none),
+(max-width: 1024px) {
   .cursor-glow {
     display: none;
   }
@@ -741,9 +742,17 @@ a.topbar-item:hover {
 }
 
 @keyframes pulseDot {
-  0% { box-shadow: 0 0 0 0 rgba(95, 211, 111, 0.7); }
-  70% { box-shadow: 0 0 0 10px rgba(95, 211, 111, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(95, 211, 111, 0); }
+  0% {
+    box-shadow: 0 0 0 0 rgba(95, 211, 111, 0.7);
+  }
+
+  70% {
+    box-shadow: 0 0 0 10px rgba(95, 211, 111, 0);
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 rgba(95, 211, 111, 0);
+  }
 }
 
 .hero-title {
@@ -809,6 +818,7 @@ a.topbar-item:hover {
     opacity: 0;
     transform: translateY(12px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -1055,8 +1065,15 @@ a.topbar-item:hover {
 }
 
 @keyframes mouseScroll {
-  0% { transform: translateY(0); opacity: 1; }
-  100% { transform: translateY(12px); opacity: 0; }
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateY(12px);
+    opacity: 0;
+  }
 }
 
 /* Layered Animated Ocean Waves */
@@ -1078,33 +1095,38 @@ a.topbar-item:hover {
   height: 52px;
 }
 
-.wave-parallax > use {
+.wave-parallax>use {
   animation: moveForever 20s cubic-bezier(0.55, 0.5, 0.45, 0.5) infinite;
 }
 
-.wave-parallax > use:nth-child(1) {
+.wave-parallax>use:nth-child(1) {
   animation-delay: -2s;
   animation-duration: 9s;
 }
 
-.wave-parallax > use:nth-child(2) {
+.wave-parallax>use:nth-child(2) {
   animation-delay: -3s;
   animation-duration: 13s;
 }
 
-.wave-parallax > use:nth-child(3) {
+.wave-parallax>use:nth-child(3) {
   animation-delay: -4s;
   animation-duration: 16s;
 }
 
-.wave-parallax > use:nth-child(4) {
+.wave-parallax>use:nth-child(4) {
   animation-delay: -5s;
   animation-duration: 22s;
 }
 
 @keyframes moveForever {
-  0% { transform: translate3d(-90px, 0, 0); }
-  100% { transform: translate3d(85px, 0, 0); }
+  0% {
+    transform: translate3d(-90px, 0, 0);
+  }
+
+  100% {
+    transform: translate3d(85px, 0, 0);
+  }
 }
 
 /* ==========================================================================
@@ -1520,11 +1542,11 @@ a.topbar-item:hover {
 
 .timeline-track {
   position: absolute;
-  top: 46px;
-  left: 4%;
-  right: 4%;
+  top: 53px;
+  left: 5%;
+  right: 5%;
   height: 4px;
-  background: rgba(11, 42, 122, 0.12);
+  background: rgba(11, 42, 122, 0.16);
   border-radius: 4px;
   z-index: 1;
 }
@@ -1937,8 +1959,13 @@ a.topbar-item:hover {
   color: var(--white);
 }
 
-.carousel-btn.prev { left: 4px; }
-.carousel-btn.next { right: 4px; }
+.carousel-btn.prev {
+  left: 4px;
+}
+
+.carousel-btn.next {
+  right: 4px;
+}
 
 .carousel-dots {
   display: flex;
@@ -1990,8 +2017,13 @@ a.topbar-item:hover {
 }
 
 @keyframes marqueeScroll {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(-50%); }
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
 }
 
 .partner-logo {
@@ -2128,10 +2160,10 @@ a.topbar-item:hover {
   transition: all 0.2s ease;
 }
 
-.form-group input:focus + label,
-.form-group input:not(:placeholder-shown) + label,
-.form-group textarea:focus + label,
-.form-group textarea:not(:placeholder-shown) + label {
+.form-group input:focus+label,
+.form-group input:not(:placeholder-shown)+label,
+.form-group textarea:focus+label,
+.form-group textarea:not(:placeholder-shown)+label {
   top: 0.28rem;
   font-size: 0.72rem;
   font-weight: 700;
@@ -2175,8 +2207,15 @@ a.topbar-item:hover {
 }
 
 @keyframes fadeSlideUp {
-  from { opacity: 0; transform: translateY(10px); }
-  to { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .contact-info-cards {
@@ -2700,6 +2739,7 @@ a.topbar-item:hover {
     padding: 8px 6px 8px 8px;
     gap: 8px;
   }
+
   .dock-btn {
     width: 40px;
     height: 40px;
@@ -2767,10 +2807,21 @@ a.topbar-item:hover {
   will-change: opacity, transform;
 }
 
-.reveal-fade-up { transform: translateY(28px); }
-.reveal-fade-left { transform: translateX(-32px); }
-.reveal-fade-right { transform: translateX(32px); }
-.reveal-zoom-in { transform: scale(0.92); }
+.reveal-fade-up {
+  transform: translateY(28px);
+}
+
+.reveal-fade-left {
+  transform: translateX(-32px);
+}
+
+.reveal-fade-right {
+  transform: translateX(32px);
+}
+
+.reveal-zoom-in {
+  transform: scale(0.92);
+}
 
 .revealed {
   opacity: 1;
@@ -2810,6 +2861,7 @@ a.topbar-item:hover {
     opacity: 0;
     transform: translateY(20px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -2822,6 +2874,7 @@ a.topbar-item:hover {
     transform: translateY(26px);
     clip-path: inset(0 0 100% 0);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -2834,6 +2887,7 @@ a.topbar-item:hover {
     opacity: 0;
     transform: translateX(30px) scale(0.96);
   }
+
   to {
     opacity: 1;
     transform: translateX(0) scale(1);
@@ -2841,8 +2895,13 @@ a.topbar-item:hover {
 }
 
 @keyframes kenBurnsZoom {
-  from { transform: scale(1); }
-  to { transform: scale(1.07); }
+  from {
+    transform: scale(1);
+  }
+
+  to {
+    transform: scale(1.07);
+  }
 }
 
 /* Floating Ambient Orbs & About Badge */
@@ -2855,13 +2914,23 @@ a.topbar-item:hover {
 }
 
 @keyframes floatOrb1 {
-  from { transform: translate(0, 0) scale(1); }
-  to { transform: translate(-25px, 22px) scale(1.08); }
+  from {
+    transform: translate(0, 0) scale(1);
+  }
+
+  to {
+    transform: translate(-25px, 22px) scale(1.08);
+  }
 }
 
 @keyframes floatOrb2 {
-  from { transform: translate(0, 0) scale(1); }
-  to { transform: translate(28px, -20px) scale(1.06); }
+  from {
+    transform: translate(0, 0) scale(1);
+  }
+
+  to {
+    transform: translate(28px, -20px) scale(1.06);
+  }
 }
 
 .about-floating-badge {
@@ -2869,8 +2938,15 @@ a.topbar-item:hover {
 }
 
 @keyframes gentleFloat {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-7px); }
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-7px);
+  }
 }
 
 /* Section Title & Tag Animated Reveal */
@@ -2891,6 +2967,7 @@ a.topbar-item:hover {
     opacity: 0;
     transform: scale(0.86) translateY(8px);
   }
+
   to {
     opacity: 1;
     transform: scale(1) translateY(0);
@@ -2903,8 +2980,15 @@ a.topbar-item:hover {
 }
 
 @keyframes circuitIconPulse {
-  0%, 100% { box-shadow: 0 0 0 0 rgba(46, 168, 74, 0.35); }
-  50% { box-shadow: 0 0 0 10px rgba(46, 168, 74, 0); }
+
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(46, 168, 74, 0.35);
+  }
+
+  50% {
+    box-shadow: 0 0 0 10px rgba(46, 168, 74, 0);
+  }
 }
 
 /* Why Choose Us Icon Hover Bounce */
@@ -2913,8 +2997,15 @@ a.topbar-item:hover {
 }
 
 @keyframes iconBounce {
-  0%, 100% { transform: translateY(0); }
-  45% { transform: translateY(-6px) scale(1.08); }
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  45% {
+    transform: translateY(-6px) scale(1.08);
+  }
 }
 
 /* ==========================================================================
@@ -2922,9 +3013,27 @@ a.topbar-item:hover {
    ========================================================================== */
 @media (max-width: 1280px) {
   .timeline-steps {
+    grid-template-columns: repeat(7, 1fr);
+    gap: 0.65rem;
+  }
+  .timeline-track {
+    top: 49px;
+    left: 5%;
+    right: 5%;
+  }
+  .step-node {
+    width: 54px;
+    height: 54px;
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 992px) {
+  .timeline-steps {
     grid-template-columns: repeat(4, 1fr);
     gap: 2rem 1rem;
   }
+
   .timeline-track {
     display: none;
   }
@@ -3502,9 +3611,22 @@ a.topbar-item:hover {
   background: var(--circuit-green);
 }
 
-.lightbox-close { top: 1.5rem; right: 1.5rem; }
-.lightbox-prev { left: 1.5rem; top: 50%; transform: translateY(-50%); }
-.lightbox-next { right: 1.5rem; top: 50%; transform: translateY(-50%); }
+.lightbox-close {
+  top: 1.5rem;
+  right: 1.5rem;
+}
+
+.lightbox-prev {
+  left: 1.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.lightbox-next {
+  right: 1.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+}
 
 /* Contact Page Map Embed */
 .map-embed-frame {
@@ -3523,10 +3645,12 @@ a.topbar-item:hover {
 }
 
 @media (max-width: 1024px) {
+
   .mvv-grid,
   .gallery-grid {
     grid-template-columns: repeat(2, 1fr);
   }
+
   .achievements-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -3536,13 +3660,20 @@ a.topbar-item:hover {
   .page-hero {
     padding: 6.5rem 0 3.75rem;
   }
+
   .mvv-grid,
   .gallery-grid,
   .achievements-grid {
     grid-template-columns: 1fr;
   }
-  .lightbox-prev { left: 0.5rem; }
-  .lightbox-next { right: 0.5rem; }
+
+  .lightbox-prev {
+    left: 0.5rem;
+  }
+
+  .lightbox-next {
+    right: 0.5rem;
+  }
 }
 
 /* ==========================================================================
@@ -3552,6 +3683,7 @@ a.topbar-item:hover {
   html {
     scroll-behavior: auto;
   }
+
   *,
   *::before,
   *::after {
@@ -3559,6 +3691,7 @@ a.topbar-item:hover {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
+
   .reveal-fade-up,
   .reveal-fade-left,
   .reveal-fade-right,
