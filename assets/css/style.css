@@ -109,7 +109,7 @@ textarea {
 
 .small-caps {
   letter-spacing: 0.16em;
-  text-transform: uppercase;
+  text-transform: capitalize;
   font-weight: 700;
   font-size: 0.78rem;
 }
@@ -126,7 +126,7 @@ textarea {
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.18em;
-  text-transform: uppercase;
+  text-transform: capitalize;
   color: var(--circuit-green);
   background: rgba(46, 168, 74, 0.1);
   border: 1px solid rgba(46, 168, 74, 0.25);
@@ -145,7 +145,7 @@ textarea {
   font-family: var(--font-heading);
   font-size: clamp(1.55rem, 2.7vw, 2.35rem);
   font-weight: 800;
-  text-transform: uppercase;
+  text-transform: capitalize;
   color: var(--navy);
   line-height: 1.18;
   margin-bottom: 0.75rem;
@@ -220,7 +220,7 @@ textarea {
   font-family: var(--font-heading);
   font-weight: 700;
   font-size: 0.9rem;
-  text-transform: uppercase;
+  text-transform: capitalize;
   letter-spacing: 0.05em;
   padding: 0.85rem 1.7rem;
   border-radius: 999px;
@@ -498,7 +498,7 @@ a.topbar-item:hover {
   font-family: var(--font-heading);
   font-size: 0.84rem;
   font-weight: 700;
-  text-transform: uppercase;
+  text-transform: capitalize;
   letter-spacing: 0.05em;
   color: var(--navy);
   position: relative;
@@ -763,7 +763,7 @@ a.topbar-item:hover {
   font-size: clamp(1.75rem, 3.1vw, 2.95rem);
   font-weight: 900;
   line-height: 1.12;
-  text-transform: uppercase;
+  text-transform: capitalize;
   margin-bottom: 0.9rem;
   text-shadow: 0 6px 24px rgba(7, 27, 82, 0.4);
 }
@@ -1040,7 +1040,7 @@ a.topbar-item:hover {
   color: rgba(255, 255, 255, 0.82);
   font-size: 0.68rem;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
+  text-transform: capitalize;
 }
 
 @media (max-height: 760px) {
@@ -1305,7 +1305,7 @@ a.topbar-item:hover {
   font-family: var(--font-heading);
   font-size: 0.78rem;
   font-weight: 700;
-  text-transform: uppercase;
+  text-transform: capitalize;
   letter-spacing: 0.05em;
   padding: 0.58rem 1.05rem;
   border-radius: 999px;
@@ -1425,7 +1425,7 @@ a.topbar-item:hover {
   font-family: var(--font-heading);
   font-size: 0.68rem;
   font-weight: 700;
-  text-transform: uppercase;
+  text-transform: capitalize;
   letter-spacing: 0.08em;
   padding: 0.28rem 0.7rem;
   border-radius: 999px;
@@ -1511,7 +1511,7 @@ a.topbar-item:hover {
   display: block;
   font-size: 0.68rem;
   color: var(--text-muted);
-  text-transform: uppercase;
+  text-transform: capitalize;
   letter-spacing: 0.04em;
 }
 
@@ -2089,7 +2089,7 @@ a.topbar-item:hover {
   font-family: var(--font-heading);
   font-size: clamp(1.9rem, 3.6vw, 2.9rem);
   font-weight: 900;
-  text-transform: uppercase;
+  text-transform: capitalize;
   margin-bottom: 1rem;
 }
 
@@ -2329,10 +2329,18 @@ a.topbar-item:hover {
 .footer-logo-wrap {
   display: inline-block;
   background: var(--white);
-  padding: 8px 14px;
+  padding: 8px 16px;
   border-radius: 12px;
   margin-bottom: 1rem;
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22);
+}
+
+.footer-logo-wrap img {
+  height: 48px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  display: block;
 }
 
 .footer-brand p {
@@ -2414,7 +2422,7 @@ a.topbar-item:hover {
   font-family: var(--font-heading);
   font-size: 0.96rem;
   font-weight: 800;
-  text-transform: uppercase;
+  text-transform: capitalize;
   color: var(--white);
   margin-bottom: 1.1rem;
   letter-spacing: 0.04em;
@@ -2614,7 +2622,7 @@ a.topbar-item:hover {
   font-family: var(--font-heading);
   font-size: 0.72rem;
   font-weight: 700;
-  text-transform: uppercase;
+  text-transform: capitalize;
   padding: 0.3rem 0.8rem;
   border-radius: 999px;
 }
@@ -2639,7 +2647,7 @@ a.topbar-item:hover {
 .modal-info-col h3 {
   font-family: var(--font-heading);
   font-size: 0.9rem;
-  text-transform: uppercase;
+  text-transform: capitalize;
   color: var(--navy);
   margin-bottom: 0.65rem;
 }
@@ -3334,7 +3342,7 @@ a.topbar-item:hover {
   font-family: var(--font-heading);
   font-size: clamp(2rem, 4vw, 3.1rem);
   font-weight: 900;
-  text-transform: uppercase;
+  text-transform: capitalize;
   line-height: 1.14;
   margin-bottom: 0.85rem;
 }
@@ -3521,7 +3529,7 @@ a.topbar-item:hover {
   font-family: var(--font-heading);
   font-size: 0.68rem;
   font-weight: 700;
-  text-transform: uppercase;
+  text-transform: capitalize;
   letter-spacing: 0.08em;
   color: var(--light-green);
   background: rgba(46, 168, 74, 0.22);

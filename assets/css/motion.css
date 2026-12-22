@@ -1178,7 +1178,7 @@ a.product-card {
   font-family: var(--font-heading);
   font-size: 0.74rem;
   font-weight: 700;
-  text-transform: uppercase;
+  text-transform: capitalize;
   letter-spacing: 0.08em;
   color: var(--navy);
   background: rgba(30, 111, 217, 0.1);
@@ -1453,7 +1453,7 @@ a.product-card {
   font-family: var(--font-heading);
   font-size: 0.72rem;
   font-weight: 700;
-  text-transform: uppercase;
+  text-transform: capitalize;
   letter-spacing: 0.08em;
   padding: 0.32rem 0.75rem;
   border-radius: 999px;
