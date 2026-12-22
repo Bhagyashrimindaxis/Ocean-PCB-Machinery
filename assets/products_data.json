@@ -18,12 +18,6 @@
     "image": "assets/img/automatic-tool-change-pcb-drilling-and-routing-machine-1.webp"
   },
   {
-    "id": "automatic-tool-change-pcb-drilling-machine-1",
-    "name": "Automatic Tool Change PCB Drilling Machine",
-    "category": "Drilling / ATC",
-    "image": "assets/img/automatic-tool-change-pcb-drilling-machine-1.webp"
-  },
-  {
     "id": "cnc-pcb-drilling-machine-1",
     "name": "CNC PCB Drilling Machine",
     "category": "Drilling",

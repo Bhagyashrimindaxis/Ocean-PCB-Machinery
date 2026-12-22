@@ -425,18 +425,6 @@ document.addEventListener('DOMContentLoaded', () => {
         ['Application', 'Drilling & Routing Multi-Up FR4 Panels']
       ]
     },
-    'automatic-tool-change-pcb-drilling-machine-1': {
-      title: 'Automatic Tool Change PCB Drilling Machine',
-      category: 'Drilling / ATC',
-      img: 'assets/img/automatic-tool-change-pcb-drilling-machine-1.webp',
-      desc: 'Enclosed DrillMaster Automatic Tool Change CNC PCB drilling machine featuring a lift-up protective hood and integrated PC CNC controller.',
-      specs: [
-        ['Spindle Speed', 'Up to 60,000 RPM'],
-        ['Repeatability', '±0.01 mm'],
-        ['Enclosure', 'Pneumatic Lift-Up Safety Hood'],
-        ['Controller', 'Dedicated PC CNC Motion System']
-      ]
-    },
     'cnc-pcb-drilling-machine-1': {
       title: 'CNC PCB Drilling Machine',
       category: 'Drilling',
@@ -535,20 +523,96 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   };
 
-  // Filter Tabs & Navbar Dropdown Filter Links
+  // Filter Tabs, Pagination & Navbar Dropdown Filter Links
   const filterBtns = document.querySelectorAll('.filter-btn');
-  const productCards = document.querySelectorAll('.product-card');
+  const productCards = document.querySelectorAll('#products-grid .product-card');
+  const paginationContainer = document.getElementById('products-pagination');
+  const PRODUCTS_PER_PAGE = 12;
+  let activeFilter = 'all';
+  let currentPage = 1;
+
+  const renderProductsPage = (shouldScroll = false) => {
+    const filteredCards = Array.from(productCards).filter(
+      (card) => activeFilter === 'all' || card.dataset.category === activeFilter
+    );
+
+    if (!paginationContainer) {
+      productCards.forEach((card) => {
+        const match = activeFilter === 'all' || card.dataset.category === activeFilter;
+        card.classList.toggle('hide', !match);
+      });
+      return;
+    }
+
+    const totalItems = filteredCards.length;
+    const totalPages = Math.max(1, Math.ceil(totalItems / PRODUCTS_PER_PAGE));
+    if (currentPage > totalPages) currentPage = totalPages;
+
+    const startIdx = (currentPage - 1) * PRODUCTS_PER_PAGE;
+    const endIdx = Math.min(startIdx + PRODUCTS_PER_PAGE, totalItems);
+    const visibleSet = new Set(filteredCards.slice(startIdx, endIdx));
+
+    productCards.forEach((card) => {
+      const show = visibleSet.has(card);
+      card.classList.toggle('hide', !show);
+      if (show && card.classList.contains('reveal-fade-up')) {
+        card.classList.add('is-visible');
+      }
+    });
+
+    if (totalItems === 0) {
+      paginationContainer.innerHTML = '';
+      return;
+    }
+
+    let buttonsHtml = `
+      <button type="button" class="page-btn" data-page="${currentPage - 1}" ${currentPage === 1 ? 'disabled' : ''}>
+        &lsaquo; Prev
+      </button>`;
+
+    for (let p = 1; p <= totalPages; p++) {
+      buttonsHtml += `
+        <button type="button" class="page-btn ${p === currentPage ? 'active' : ''}" data-page="${p}" aria-current="${p === currentPage ? 'page' : 'false'}">
+          ${p}
+        </button>`;
+    }
+
+    buttonsHtml += `
+      <button type="button" class="page-btn" data-page="${currentPage + 1}" ${currentPage === totalPages ? 'disabled' : ''}>
+        Next &rsaquo;
+      </button>`;
+
+    paginationContainer.innerHTML = `
+      <div class="pagination-controls">${buttonsHtml}</div>
+      <p class="pagination-info">Showing ${startIdx + 1}&ndash;${endIdx} of ${totalItems} products</p>
+    `;
+
+    paginationContainer.querySelectorAll('.page-btn[data-page]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        if (btn.disabled) return;
+        currentPage = Number(btn.dataset.page);
+        renderProductsPage(true);
+      });
+    });
+
+    if (shouldScroll) {
+      const section = document.querySelector('.products-section');
+      if (section) {
+        const y = section.getBoundingClientRect().top + window.scrollY - 90;
+        window.scrollTo({ top: y, behavior: 'smooth' });
+      }
+    }
+  };
 
   const applyProductFilter = (filter) => {
+    activeFilter = filter || 'all';
+    currentPage = 1;
     filterBtns.forEach((b) => {
-      const isMatch = b.dataset.filter === filter;
+      const isMatch = b.dataset.filter === activeFilter;
       b.classList.toggle('active', isMatch);
       b.setAttribute('aria-selected', String(isMatch));
     });
-    productCards.forEach((card) => {
-      const match = filter === 'all' || card.dataset.category === filter;
-      card.classList.toggle('hide', !match);
-    });
+    renderProductsPage(false);
   };
 
   filterBtns.forEach((btn) => {
@@ -558,6 +622,10 @@ document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('[data-nav-filter]').forEach((link) => {
     link.addEventListener('click', () => applyProductFilter(link.dataset.navFilter));
   });
+
+  if (paginationContainer && productCards.length > 0) {
+    renderProductsPage(false);
+  }
 
   // Modal Logic
   const modal = document.getElementById('product-modal');
@@ -602,6 +670,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   document.querySelectorAll('.product-card[data-product-id]').forEach((card) => {
     card.addEventListener('click', (e) => {
+      if (card.tagName === 'A' && card.getAttribute('href')) return;
       if (e.target.closest('.view-details-btn')) return;
       openModal(card.dataset.productId);
     });
@@ -977,7 +1046,9 @@ document.addEventListener('DOMContentLoaded', () => {
       const clone = card.cloneNode(true);
       clone.setAttribute('aria-hidden', 'true');
       clone.classList.add('revealed');
-      clone.addEventListener('click', () => openModal(clone.dataset.productId));
+      if (clone.tagName !== 'A') {
+        clone.addEventListener('click', () => openModal(clone.dataset.productId));
+      }
       prodTrack.appendChild(clone);
     });
 
@@ -1019,4 +1090,34 @@ document.addEventListener('DOMContentLoaded', () => {
 
     requestAnimationFrame(tickCarousel);
   }
+
+  /* ------------------------------------------------------------------------
+     16. Product Detail Page: Thumbnail Switcher & Animated Title
+     ------------------------------------------------------------------------ */
+  const pdMainImg = document.getElementById('pd-main-img');
+  const pdThumbs = document.querySelectorAll('.pd-thumb');
+  if (pdMainImg && pdThumbs.length) {
+    pdThumbs.forEach((thumb) => {
+      thumb.addEventListener('click', () => {
+        const nextSrc = thumb.dataset.full;
+        if (!nextSrc || pdMainImg.getAttribute('src') === nextSrc) return;
+        pdThumbs.forEach((t) => t.classList.remove('active'));
+        thumb.classList.add('active');
+        pdMainImg.classList.add('switching');
+        setTimeout(() => {
+          pdMainImg.src = nextSrc;
+          if (thumb.dataset.alt) pdMainImg.alt = thumb.dataset.alt;
+          pdMainImg.classList.remove('switching');
+        }, 180);
+      });
+    });
+  }
+
+  document.querySelectorAll('.pd-anim-title').forEach((titleEl) => {
+    if (prefersReducedMotion) return;
+    const words = titleEl.textContent.trim().split(/\s+/);
+    titleEl.innerHTML = words
+      .map((word, idx) => `<span class="pd-word" style="animation-delay: ${idx * 85}ms">${word}</span>`)
+      .join(' ');
+  });
 });
