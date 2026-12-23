@@ -34,14 +34,14 @@
 }
 
 .ck-title {
-  font-family: var(--font-heading);
-  font-size: clamp(1.85rem, 3.2vw, 2.65rem);
-  font-weight: 900;
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(1.75rem, 3.2vw, 44px);
+  font-weight: 800;
   letter-spacing: -0.02em;
   text-transform: capitalize;
   color: #071b52;
   margin: 0 0 0.85rem;
-  line-height: 1.15;
+  line-height: 1.25;
 }
 
 .ck-subtitle {
@@ -102,10 +102,10 @@
 }
 
 .ck-hero-h1 {
-  font-family: var(--font-heading);
-  font-size: clamp(2rem, 3.5vw, 3.1rem);
-  font-weight: 900;
-  line-height: 1.08;
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(1.85rem, 3.4vw, 44px);
+  font-weight: 800;
+  line-height: 1.25;
   letter-spacing: -0.02em;
   text-transform: capitalize;
   margin: 0 0 1.15rem;
@@ -459,9 +459,10 @@
 }
 
 .ck-why-title {
-  font-family: var(--font-heading);
-  font-size: clamp(1.9rem, 3.2vw, 2.55rem);
-  font-weight: 900;
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(1.75rem, 3.2vw, 44px);
+  font-weight: 800;
+  line-height: 1.25;
   letter-spacing: 0.04em;
   text-transform: capitalize;
   color: #ffffff;
@@ -999,6 +1000,12 @@
   padding: 3.5rem 0;
 }
 
+#about-type-title {
+  text-transform: none;
+  font-size: clamp(1.55rem, 2.35vw, 2.15rem);
+  line-height: 1.25;
+}
+
 #about .section-lead,
 #about .about-text {
   font-size: 1.02rem;
@@ -1289,7 +1296,7 @@
   display: grid;
   grid-template-columns: 1fr 1.05fr;
   gap: 2.75rem;
-  align-items: start;
+  align-items: center;
 }
 
 .ck-network-title {
@@ -1361,7 +1368,7 @@
   overflow: hidden;
   border: 1px solid #e2e8f0;
   box-shadow: 0 10px 26px rgba(15, 23, 42, 0.08);
-  height: 225px;
+  height: 280px;
 }
 
 .ck-network-map iframe {
